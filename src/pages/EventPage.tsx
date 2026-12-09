@@ -3,6 +3,7 @@
 // Lichess.
 
 import { useParams } from "react-router-dom";
+import { eventTitle } from "../../shared/titles.ts";
 import type { EventSummary } from "../../shared/types.ts";
 import { ContentView } from "../components/ContentView.tsx";
 import { RowGroups } from "../components/RowGroups.tsx";
@@ -22,7 +23,7 @@ export function EventPage() {
 }
 
 function EventView({ event }: { event: EventSummary }) {
-  useTitle(`${event.name} · Resultify`);
+  useTitle(eventTitle(event.name));
   return (
     <>
       <h1 className="page-title">{event.name}</h1>

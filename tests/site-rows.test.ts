@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { GameRow } from "../shared/types.ts";
 import { groupByDay, groupByStage } from "../src/lib/group-rows.ts";
-import { dayLabel, resultLabel, shortName, timeControlTag, winnerOf } from "../src/lib/labels.ts";
+import { resultLabel, shortName } from "../shared/labels.ts";
+import { dayLabel, timeControlTag, winnerOf } from "../src/lib/labels.ts";
 
 function row(id: string, date: string, stage: string): GameRow {
   return {

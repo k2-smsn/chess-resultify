@@ -5,7 +5,8 @@
 
 import { Link } from "react-router-dom";
 import type { GameRow, Player } from "../../shared/types.ts";
-import { resultLabel, shortName, timeControlTag, winnerOf } from "../lib/labels.ts";
+import { resultLabel, shortName } from "../../shared/labels.ts";
+import { timeControlTag, winnerOf } from "../lib/labels.ts";
 import { MustReadMeter } from "./MustReadMeter.tsx";
 
 interface ResultRowProps {

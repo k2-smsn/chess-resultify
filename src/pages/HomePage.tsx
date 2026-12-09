@@ -10,7 +10,8 @@ import { RowGroups } from "../components/RowGroups.tsx";
 import { indexPath } from "../lib/content.ts";
 import { groupByDay } from "../lib/group-rows.ts";
 import { useContent } from "../lib/use-content.ts";
-import { SITE_TITLE, useTitle } from "../lib/use-title.ts";
+import { SITE_TITLE } from "../../shared/titles.ts";
+import { useTitle } from "../lib/use-title.ts";
 
 const FILTER_PARAM = "must";
 

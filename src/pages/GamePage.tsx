@@ -11,7 +11,7 @@ import { ResultRow } from "../components/ResultRow.tsx";
 import { Verdict } from "../components/Verdict.tsx";
 import { gamePath } from "../lib/content.ts";
 import { NotFound } from "./NotFound.tsx";
-import { resultLabel, shortName } from "../lib/labels.ts";
+import { gameTitle } from "../../shared/titles.ts";
 import { useContent } from "../lib/use-content.ts";
 import { useTitle } from "../lib/use-title.ts";
 
@@ -53,8 +53,4 @@ function GameLinks({ game }: { game: Game }) {
 
 function hasText(game: Game): boolean {
   return game.verdict !== "";
-}
-
-function gameTitle(game: Game): string {
-  return `${resultLabel(game.result)} ${shortName(game.white)} vs ${shortName(game.black)} · Resultify`;
 }

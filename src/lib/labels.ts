@@ -1,7 +1,7 @@
 // LABELS
 // The words and marks a result row shows for the facts in the content files.
 
-import type { Player, Result, Tier, TimeControl } from "../../shared/types.ts";
+import type { Result, Tier, TimeControl } from "../../shared/types.ts";
 
 // The meter's word and its number of lit bars, from one to four. The word carries the meaning, so colour is never
 // the only signal.
@@ -14,22 +14,11 @@ export const TIER_WORDS: Record<Tier, string> = {
 
 export const TIER_BARS: Record<Tier, number> = { grey: 1, blue: 2, green: 3, gold: 4 };
 
-const RESULT_LABELS: Record<Result, string> = { "1-0": "1–0", "0-1": "0–1", "1/2-1/2": "½–½" };
-
-export function resultLabel(result: Result): string {
-  return RESULT_LABELS[result];
-}
-
 // The side that won, or null for a draw.
 export function winnerOf(result: Result): "white" | "black" | null {
   if (result === "1-0") return "white";
   if (result === "0-1") return "black";
   return null;
-}
-
-// Broadcasts often write "Surname, Given name". The surname alone keeps a row short.
-export function shortName(player: Player): string {
-  return player.name.split(",")[0]!.trim();
 }
 
 // Classical is the default and gets no tag, so only rapid, blitz and armageddon games are marked.
