@@ -14,8 +14,9 @@ export const BROADCAST_LIST_SIZE = 100;
 
 // ENGINE
 export const ENGINE_DEPTH = 18;
-// Search threads and hash table size in megabytes. More threads finish each position sooner on a multi-core runner.
-export const ENGINE_THREADS = 4;
+// Search threads and hash table size in megabytes. One thread reaches a fixed depth fastest, because extra threads
+// mostly widen the search instead of finishing it sooner, and it gives the same evaluations on every run.
+export const ENGINE_THREADS = 1;
 export const ENGINE_HASH_MB = 256;
 // A position that takes longer than this ends the engine process, and the game it belonged to is skipped.
 export const ENGINE_TIMEOUT_MS = 120_000;

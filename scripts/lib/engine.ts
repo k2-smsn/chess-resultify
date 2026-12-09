@@ -3,7 +3,6 @@
 // position, so a run that finds every game already cached never starts it, and a process that died is replaced on
 // the next position.
 
-import { createRequire } from "node:module";
 import { ENGINE_DEPTH, ENGINE_HASH_MB, ENGINE_THREADS, ENGINE_TIMEOUT_MS } from "../config.ts";
 import { readEvaluation } from "./uci-evaluation.ts";
 import { UciProcess, type EngineCommand } from "./uci.ts";
@@ -39,17 +38,9 @@ async function startEngine(): Promise<UciProcess> {
   return engine;
 }
 
-// `STOCKFISH_PATH` names a native Stockfish binary, as installed on the build server. Without it the run falls
-// back to the Stockfish package from npm.
+// `STOCKFISH_PATH` names a native Stockfish binary, such as the one installed on the build server.
 function engineCommand(): EngineCommand {
   const path = process.env.STOCKFISH_PATH;
-  return path ? { program: path, args: [] } : npmStockfishCommand();
-}
-
-// NPM STOCKFISH
-// The WebAssembly build of Stockfish from the `stockfish` package, run by Node itself. It needs no download besides
-// `npm install`, but it is slower than a native binary and makes the install heavy.
-function npmStockfishCommand(): EngineCommand {
-  const require = createRequire(import.meta.url);
-  return { program: process.execPath, args: [require.resolve("stockfish/bin/stockfish-19.js")] };
+  if (!path) throw new Error("STOCKFISH_PATH is not set. Point it to a Stockfish binary.");
+  return { program: path, args: [] };
 }
