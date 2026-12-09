@@ -5,7 +5,8 @@
 import type { Player, Section, Tier } from "../../shared/types.ts";
 import { MAX_KEYWORDS } from "../config.ts";
 import { engineAlternatives } from "./engine-best.ts";
-import { formatEval, moveLabel } from "./notation.ts";
+import { moveLabel } from "../../shared/notation.ts";
+import { formatEval } from "./notation.ts";
 import type { GameSummary, Moment } from "./types.ts";
 
 export const WRITER_INSTRUCTIONS = `You write short summaries of chess games for a site whose readers want to know in under two minutes what happened in a game and whether it is worth their time.

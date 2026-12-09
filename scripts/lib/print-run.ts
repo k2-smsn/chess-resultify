@@ -2,7 +2,8 @@
 // Prints the games a run summarised to the console, with the facts found in each, so a run can be checked by eye.
 
 import type { Player } from "../../shared/types.ts";
-import { formatEval, moveLabel } from "./notation.ts";
+import { moveLabel } from "../../shared/notation.ts";
+import { formatEval } from "./notation.ts";
 import type { AnalysedGame, Evaluation, GameSummary, Moment } from "./types.ts";
 
 // A forced mate counts as this many centipawns when swings are compared.
