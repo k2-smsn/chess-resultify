@@ -9,6 +9,8 @@ export const TOP_BOARDS = 3;
 // How far back the daily run looks for finished rounds.
 export const LOOKBACK_DAYS = 7;
 export const LICHESS_API = "https://lichess.org/api";
+// How many official broadcasts to list, the most Lichess returns in one request. It easily covers the lookback window.
+export const BROADCAST_LIST_SIZE = 100;
 
 // ENGINE
 export const ENGINE_DEPTH = 18;
