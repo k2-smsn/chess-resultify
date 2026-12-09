@@ -41,6 +41,10 @@ export const RATING_FLOOR = 2500;
 export const RATING_STEP = 20;
 export const ELITE_RATING = 2700;
 export const ELITE_PAIR_POINTS = 5;
+// Youth events are left out. Lichess gives no age field, so the event name decides: an age section such as U16,
+// "Under 16" or U-16, or a word such as Junior, Youth, Cadet, Kids, School or Scholastic. A rating section such as
+// U2000 has four digits, so it does not match.
+export const YOUTH_EVENT_PATTERN = /\b(?:u-?|under\s*)\d{1,2}\b|\b(?:junior|juniors|youth|cadet|cadets|kids|school|schools|scholastic)\b/i;
 
 // ENGINE
 export const ENGINE_DEPTH = 18;

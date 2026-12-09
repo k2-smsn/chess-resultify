@@ -48,6 +48,20 @@ describe("rankGames", () => {
     ]);
   });
 
+  it("leaves out youth events but keeps rating sections", () => {
+    const names = [
+      "World Youth Championship U16",
+      "European Junior Championship 2026",
+      "Kazakhstan Girls Under 12",
+      "National Scholastic Finals",
+      "Asian Cadets U-14 Open",
+      "Chicago Open U2000",
+      "Tata Steel Masters",
+    ];
+    const rounds = names.map((name) => ({ round: { ...round(name, "Round 1", 3), eventName: name }, games: [game(name)] }));
+    expect(order(rounds)).toEqual(["Chicago Open U2000 10", "Tata Steel Masters 10"]);
+  });
+
   it("leaves out games the site already holds", () => {
     expect(order([{ round: round("open", "Round 1", 3), games: [game("a"), game("b")] }], ["a"])).toEqual(["b 10"]);
   });

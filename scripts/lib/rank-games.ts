@@ -2,7 +2,7 @@
 // Orders the finished games of a run by how much readers are likely to care, before any of them is analysed. A
 // game scores points for its event tier, its stage and the strength of its players, and the highest score comes
 // first. Games already stored are left out, and so are engine games, where Lichess titles a player BOT, because
-// their ratings near 3700 would push every human game off the list.
+// their ratings near 3700 would push every human game off the list. Youth events are left out as well.
 
 import type { Player } from "../../shared/types.ts";
 import {
@@ -12,6 +12,7 @@ import {
   RATING_FLOOR,
   RATING_STEP,
   STAGE_POINTS,
+  YOUTH_EVENT_PATTERN,
 } from "../config.ts";
 import { toStage } from "./stage.ts";
 import type { Candidate, ParsedGame, RoundRef } from "./types.ts";
@@ -22,10 +23,16 @@ export interface RoundGames {
 }
 
 export function rankGames(rounds: RoundGames[], storedIds: Set<string>): Candidate[] {
-  const candidates = rounds.flatMap(({ round, games }) =>
-    games.filter((game) => !storedIds.has(game.id) && !isEngineGame(game)).map((game) => toCandidate(round, game)),
-  );
+  const candidates = rounds
+    .filter(({ round }) => !isYouthEvent(round))
+    .flatMap(({ round, games }) =>
+      games.filter((game) => !storedIds.has(game.id) && !isEngineGame(game)).map((game) => toCandidate(round, game)),
+    );
   return sortBestFirst(candidates);
+}
+
+function isYouthEvent(round: RoundRef): boolean {
+  return YOUTH_EVENT_PATTERN.test(round.eventName);
 }
 
 function isEngineGame(game: ParsedGame): boolean {
