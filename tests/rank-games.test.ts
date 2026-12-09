@@ -41,6 +41,13 @@ describe("rankGames", () => {
     expect(order([{ round: round("club", "Round 1", 0), games: [game("unrated")] }])).toEqual(["unrated 0"]);
   });
 
+  it("leaves out engine games", () => {
+    const engines = { ...game("tcec", 3779, 3718), white: { name: "LCZero", title: "BOT", rating: 3779 } };
+    expect(order([{ round: round("tcec", "Round 1", 3), games: [engines, game("human", 2600, 2600)] }])).toEqual([
+      "human 15",
+    ]);
+  });
+
   it("leaves out games the site already holds", () => {
     expect(order([{ round: round("open", "Round 1", 3), games: [game("a"), game("b")] }], ["a"])).toEqual(["b 10"]);
   });
