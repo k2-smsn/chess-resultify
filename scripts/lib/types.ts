@@ -10,6 +10,9 @@ export interface RoundRef {
   url: string;
   eventId: string;
   eventName: string;
+  // How Lichess rates the event, from 3 for a normal official broadcast to 5 for the very top events. Zero when
+  // Lichess gives none.
+  eventTier: number;
   // The FIDE time control Lichess gives for the whole event, such as "standard", "rapid" or "blitz". Empty when unknown.
   fideTimeControl: string;
   // Milliseconds since the epoch. Null when Lichess has no finish time.
@@ -90,11 +93,27 @@ export interface MasterPosition {
 // finds when the move actually played is not allowed.
 export type SecondBest = Record<number, Evaluation>;
 
+// A finished game of a round, ranked by how much readers are likely to care before it is analysed.
+export interface Candidate {
+  round: RoundRef;
+  game: ParsedGame;
+  score: number;
+}
+
 // Everything the pipeline knows about one game: the moves and evaluations, the facts found in them, and the
 // content file they become.
 export interface GameSummary {
+  round: RoundRef;
   analysed: AnalysedGame;
   opening: Opening;
   moments: Moment[];
   game: Game;
+}
+
+// The text the writer adds to a game: a verdict, the verdict's keywords, and a title and body for each section in
+// the same order as the game's sections.
+export interface GameText {
+  verdict: string;
+  keywords: string[];
+  sections: { title: string; body: string }[];
 }

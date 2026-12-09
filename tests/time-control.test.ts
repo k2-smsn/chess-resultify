@@ -4,7 +4,7 @@ import type { RoundRef } from "../scripts/lib/types.ts";
 import { loadFixtureGame } from "./fixtures/games.ts";
 
 function round(name: string, fideTimeControl: string, eventName = "Test Open"): RoundRef {
-  return { id: "r", name, url: "", eventId: "e", eventName, fideTimeControl, finishedAt: null };
+  return { id: "r", name, url: "", eventId: "e", eventName, eventTier: 3, fideTimeControl, finishedAt: null };
 }
 
 describe("readTimeControl", () => {

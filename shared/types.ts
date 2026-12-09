@@ -75,7 +75,8 @@ export interface EventSummary {
   games: GameRow[];
 }
 
-// The Home results board. It holds the rows of roughly the last 30 days, newest first.
+// The Home results board. It holds every stored game, newest day first: the last week of scheduled runs and the
+// last few manual runs.
 export interface Index {
   updatedAt: string;
   games: GameRow[];

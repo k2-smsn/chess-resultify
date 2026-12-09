@@ -1,23 +1,18 @@
 // ROUND GAMES
-// Downloads one round and gives the finished games among its top boards, parsed.
+// Downloads one round and gives its finished games, parsed. Every board is kept, because the ranking decides which
+// games are worth summarising.
 
-import { TOP_BOARDS } from "../config.ts";
 import { fetchRoundPgn } from "./lichess.ts";
 import { isFinished, parseGame, splitPgn } from "./pgn.ts";
 import type { ParsedGame, RoundRef } from "./types.ts";
 
 export async function loadRoundGames(round: RoundRef): Promise<ParsedGame[]> {
   const pgn = await fetchRoundPgn(round.id);
-  const boards = topBoards(splitPgn(pgn));
-  return parseEach(keepFinished(boards));
+  return parseEach(keepFinished(splitPgn(pgn)));
 }
 
-function topBoards(games: string[]): string[] {
-  return games.slice(0, TOP_BOARDS);
-}
-
-// A top board still in play is left out, and a later run picks it up once it ends. The board below it does not
-// take its place, so the summaries always show the round's real top boards.
+// A game still in play is left out. A round counts as finished on Lichess once its games end, so this only drops
+// a game that never got a result.
 function keepFinished(games: string[]): string[] {
   return games.filter(isFinished);
 }

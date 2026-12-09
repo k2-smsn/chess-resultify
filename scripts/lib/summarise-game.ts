@@ -13,5 +13,5 @@ export async function summariseGame(round: RoundRef, analysed: AnalysedGame, eng
   const secondBest = await loadSecondBest(analysed, opening.bookPlies, engine);
   const moments = findMoments(analysed, secondBest);
   const game = buildGame(round, analysed, opening, moments);
-  return { analysed, opening, moments, game };
+  return { round, analysed, opening, moments, game };
 }

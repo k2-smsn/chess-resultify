@@ -6,13 +6,11 @@ import { BROADCAST_LIST_SIZE, EXPLORER_API, LICHESS_API } from "../config.ts";
 import { requestText } from "./lichess-http.ts";
 import type { MasterPosition, RoundRef } from "./types.ts";
 
-// Finished rounds of official broadcasts that ended within the last `lookbackDays`, oldest first.
-export async function fetchRecentRounds(lookbackDays: number, now: number): Promise<RoundRef[]> {
+// Finished rounds of official broadcasts that ended after `since`, in milliseconds since the epoch, newest first.
+export async function fetchRoundsFinishedSince(since: number): Promise<RoundRef[]> {
   const text = await requestText(`${LICHESS_API}/broadcast?nb=${BROADCAST_LIST_SIZE}`, "application/x-ndjson");
   const broadcasts = parseNdjson(text) as BroadcastJson[];
-  const rounds = finishedRounds(broadcasts);
-  const cutoff = lookbackCutoff(lookbackDays, now);
-  return sortOldestFirst(keepEndedAfter(rounds, cutoff));
+  return sortNewestFirst(keepEndedAfter(finishedRounds(broadcasts), since));
 }
 
 export async function fetchRound(roundId: string): Promise<RoundRef> {
@@ -38,6 +36,7 @@ export async function fetchMasterPosition(moves: string[]): Promise<MasterPositi
 interface TourJson {
   id: string;
   name: string;
+  tier?: number;
   info?: { fideTC?: string };
 }
 
@@ -87,20 +86,17 @@ function toRoundRef(tour: TourJson, round: RoundJson): RoundRef {
     url: round.url,
     eventId: tour.id,
     eventName: tour.name,
+    eventTier: tour.tier ?? 0,
     fideTimeControl: tour.info?.fideTC ?? "",
     finishedAt: round.finishedAt ?? null,
   };
 }
 
-function lookbackCutoff(lookbackDays: number, now: number): number {
-  return now - lookbackDays * 24 * 60 * 60 * 1000;
-}
-
 // A round with no finish time cannot be placed in the window, so it is left out.
 function keepEndedAfter(rounds: RoundRef[], cutoff: number): RoundRef[] {
-  return rounds.filter((round) => round.finishedAt !== null && round.finishedAt >= cutoff);
+  return rounds.filter((round) => round.finishedAt !== null && round.finishedAt > cutoff);
 }
 
-function sortOldestFirst(rounds: RoundRef[]): RoundRef[] {
-  return [...rounds].sort((a, b) => (a.finishedAt ?? 0) - (b.finishedAt ?? 0));
+function sortNewestFirst(rounds: RoundRef[]): RoundRef[] {
+  return [...rounds].sort((a, b) => (b.finishedAt ?? 0) - (a.finishedAt ?? 0));
 }

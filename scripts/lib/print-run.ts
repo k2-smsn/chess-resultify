@@ -1,27 +1,24 @@
-// ROUND REPORT
-// Prints a round and its games to the console, with the facts found in each, so a run can be checked by eye.
+// RUN REPORT
+// Prints the games a run summarised to the console, with the facts found in each, so a run can be checked by eye.
 
 import type { Player } from "../../shared/types.ts";
-import type { AnalysedGame, Evaluation, GameSummary, Moment, RoundRef } from "./types.ts";
+import { formatEval, moveLabel } from "./notation.ts";
+import type { AnalysedGame, Evaluation, GameSummary, Moment } from "./types.ts";
 
 // A forced mate counts as this many centipawns when swings are compared.
 const MATE_CP = 10_000;
 
-export function printRound(round: RoundRef, summaries: GameSummary[]): void {
-  console.log(formatRoundLine(round));
-  console.log(formatGameLines(summaries));
-}
-
-function formatRoundLine(round: RoundRef): string {
-  return `\n${round.eventName} · ${round.name} (${round.id})`;
-}
-
-function formatGameLines(summaries: GameSummary[]): string {
-  return summaries.length === 0 ? "  No finished top-board games." : summaries.map(formatSummary).join("\n");
+export function printRun(summaries: GameSummary[], candidateCount: number): void {
+  console.log(`\nSummarised ${summaries.length} of ${candidateCount} new games.`);
+  for (const summary of summaries) console.log(formatSummary(summary));
 }
 
 function formatSummary(summary: GameSummary): string {
-  return `${formatGameLine(summary.analysed)}\n           ${formatFactsLine(summary)}\n${formatMoments(summary)}`;
+  return `${formatRoundLine(summary)}\n${formatGameLine(summary.analysed)}\n           ${formatFactsLine(summary)}\n${formatMoments(summary)}${formatText(summary)}`;
+}
+
+function formatRoundLine(summary: GameSummary): string {
+  return `\n${summary.round.eventName} · ${summary.round.name} (${summary.round.id})`;
 }
 
 // The stage, time control, tier and opening, with the number of plies the game stayed in theory.
@@ -29,6 +26,14 @@ function formatFactsLine(summary: GameSummary): string {
   const { game, opening } = summary;
   const theory = `${opening.bookPlies} plies in theory`;
   return `${game.stage} · ${game.timeControl} · ${game.tier} · ${opening.name || "unnamed opening"}, ${theory}`;
+}
+
+// The verdict and section titles, once they are written.
+function formatText(summary: GameSummary): string {
+  const { verdict, sections } = summary.game;
+  if (verdict === "") return "";
+  const titles = sections.map((section) => `           ${moveLabel(section.ply, section.move ?? "")} ${section.title}`);
+  return `\n           ${verdict}\n${titles.join("\n")}`;
 }
 
 function formatMoments(summary: GameSummary): string {
@@ -71,7 +76,7 @@ function findLargestSwing(evals: Evaluation[]): number | null {
 }
 
 function formatSwing(game: AnalysedGame, ply: number): string {
-  const move = `${Math.ceil(ply / 2)}${ply % 2 === 1 ? "." : "..."}${game.plies[ply - 1]!.san}`;
+  const move = moveLabel(ply, game.plies[ply - 1]!.san);
   return `${move} (${formatEval(game.evals[ply - 1]!)} to ${formatEval(game.evals[ply]!)})`;
 }
 
@@ -80,13 +85,6 @@ function toCentipawns(evaluation: Evaluation, ply: number): number {
   if (evaluation.mate === null) return evaluation.cp ?? 0;
   const whiteWins = evaluation.mate === 0 ? ply % 2 === 1 : evaluation.mate > 0;
   return whiteWins ? MATE_CP : -MATE_CP;
-}
-
-// Pawns with a sign, such as +0.35, or a mate count such as #3 and #-2. A checkmated position reads as #0.
-function formatEval(evaluation: Evaluation): string {
-  if (evaluation.mate !== null) return `#${evaluation.mate}`;
-  const pawns = (evaluation.cp ?? 0) / 100;
-  return `${pawns >= 0 ? "+" : ""}${pawns.toFixed(2)}`;
 }
 
 function formatPlayer(player: Player): string {
