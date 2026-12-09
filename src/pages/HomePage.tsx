@@ -1,6 +1,7 @@
 // HOME
 // The results board: every stored game, grouped by day, newest first. A single chip narrows it to must-read games.
-// The chip lives in the URL, so a filtered board can be bookmarked or shared.
+// The chip lives in the URL, so a filtered board can be bookmarked or shared. Before the first content run there is
+// no index file, and the board is simply empty.
 
 import { useSearchParams } from "react-router-dom";
 import type { GameRow, Index } from "../../shared/types.ts";
@@ -20,8 +21,11 @@ export function HomePage() {
   useTitle(SITE_TITLE);
   return (
     <main className="page">
+      <h1 className="visually-hidden">Latest results</h1>
       <FilterChip active={mustReadOnly} onToggle={() => setParams(toggledParams(mustReadOnly), { replace: true })} />
-      <ContentView state={index}>{(data) => <Board rows={filterRows(data.games, mustReadOnly)} />}</ContentView>
+      <ContentView state={index} missing={<ResultsBoard rows={[]} />}>
+        {(data) => <ResultsBoard rows={filterRows(data.games, mustReadOnly)} />}
+      </ContentView>
     </main>
   );
 }
@@ -36,7 +40,7 @@ function FilterChip({ active, onToggle }: { active: boolean; onToggle: () => voi
   );
 }
 
-function Board({ rows }: { rows: GameRow[] }) {
+function ResultsBoard({ rows }: { rows: GameRow[] }) {
   if (rows.length === 0) return <p className="notice">No games to show yet. New results arrive every morning.</p>;
   return <RowGroups groups={groupByDay(rows, new Date())} />;
 }

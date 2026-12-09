@@ -1,6 +1,7 @@
 // GAME
 // One game: the same result row as on the board, the verdict, the sections with their boards, then links to the
-// full game on Lichess and to the rest of the event.
+// full game on Lichess and to the rest of the event. A game file without written text is never listed, so it is
+// treated as missing.
 
 import { Link, useParams } from "react-router-dom";
 import type { Game } from "../../shared/types.ts";
@@ -9,6 +10,7 @@ import { GameSection } from "../components/GameSection.tsx";
 import { ResultRow } from "../components/ResultRow.tsx";
 import { Verdict } from "../components/Verdict.tsx";
 import { gamePath } from "../lib/content.ts";
+import { NotFound } from "./NotFound.tsx";
 import { resultLabel, shortName } from "../lib/labels.ts";
 import { useContent } from "../lib/use-content.ts";
 import { useTitle } from "../lib/use-title.ts";
@@ -18,7 +20,7 @@ export function GamePage() {
   const game = useContent<Game>(gamePath(id));
   return (
     <main className="page">
-      <ContentView state={game}>{(data) => <GameView game={data} />}</ContentView>
+      <ContentView state={game}>{(data) => (hasText(data) ? <GameView game={data} /> : <NotFound />)}</ContentView>
     </main>
   );
 }
@@ -30,8 +32,8 @@ function GameView({ game }: { game: Game }) {
       <ResultRow row={game} asLink={false} />
       <p className="read-time">{game.readMinutes} min read</p>
       <Verdict verdict={game.verdict} keywords={game.keywords} />
-      {game.sections.map((section) => (
-        <GameSection key={section.ply} gameId={game.id} section={section} />
+      {game.sections.map((section, index) => (
+        <GameSection key={index} boardId={`${game.id}-${index}`} section={section} />
       ))}
       <GameLinks game={game} />
     </article>
@@ -47,6 +49,10 @@ function GameLinks({ game }: { game: Game }) {
       <Link to={`/event/${game.eventId}`}>All games from {game.eventName}</Link>
     </p>
   );
+}
+
+function hasText(game: Game): boolean {
+  return game.verdict !== "";
 }
 
 function gameTitle(game: Game): string {

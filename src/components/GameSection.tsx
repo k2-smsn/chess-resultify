@@ -5,7 +5,8 @@ import { moveLabel } from "../../shared/notation.ts";
 import type { Section } from "../../shared/types.ts";
 import { Board } from "./Board.tsx";
 
-export function GameSection({ gameId, section }: { gameId: string; section: Section }) {
+// The board id is unique on the page, because the board library keeps its state per id.
+export function GameSection({ boardId, section }: { boardId: string; section: Section }) {
   return (
     <section className="game-section">
       <div className="game-section-text">
@@ -15,7 +16,7 @@ export function GameSection({ gameId, section }: { gameId: string; section: Sect
         </h2>
         <p>{section.body}</p>
       </div>
-      <Board id={`${gameId}-${section.ply}`} fen={section.fen} arrow={section.arrow} />
+      <Board id={boardId} fen={section.fen} arrow={section.arrow} />
     </section>
   );
 }

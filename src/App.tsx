@@ -4,26 +4,47 @@
 
 import { lazy, Suspense, useEffect } from "react";
 import { Link, Route, Routes, useLocation, useNavigationType } from "react-router-dom";
+import { LoadErrorBoundary } from "./components/LoadErrorBoundary.tsx";
 import { EventPage } from "./pages/EventPage.tsx";
 import { HomePage } from "./pages/HomePage.tsx";
 import { NotFound } from "./pages/NotFound.tsx";
 
 const GamePage = lazy(() => import("./pages/GamePage.tsx").then((module) => ({ default: module.GamePage })));
 
+// The error boundary is keyed by path, so moving to another page clears a failure.
 export function App() {
-  useScrollToTop();
+  const { pathname } = useLocation();
+  useScrollToTop(pathname);
   return (
     <>
       <SiteHeader />
-      <Suspense fallback={<p className="notice">Loading…</p>}>
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/game/:id" element={<GamePage />} />
-          <Route path="/event/:id" element={<EventPage />} />
-          <Route path="*" element={<main className="page"><NotFound /></main>} />
-        </Routes>
-      </Suspense>
+      <LoadErrorBoundary key={pathname}>
+        <Suspense fallback={<PageLoading />}>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/game/:id" element={<GamePage />} />
+            <Route path="/event/:id" element={<EventPage />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+        </Suspense>
+      </LoadErrorBoundary>
     </>
+  );
+}
+
+function PageLoading() {
+  return (
+    <main className="page">
+      <p className="notice">Loading…</p>
+    </main>
+  );
+}
+
+function NotFoundPage() {
+  return (
+    <main className="page">
+      <NotFound />
+    </main>
   );
 }
 
@@ -40,8 +61,7 @@ function SiteHeader() {
 
 // A page opened from a link starts at the top. Going back keeps the browser's own scroll position, and only the
 // path counts, so toggling the filter chip does not move the page.
-function useScrollToTop(): void {
-  const { pathname } = useLocation();
+function useScrollToTop(pathname: string): void {
   const navigationType = useNavigationType();
   useEffect(() => {
     if (navigationType === "PUSH") window.scrollTo(0, 0);
