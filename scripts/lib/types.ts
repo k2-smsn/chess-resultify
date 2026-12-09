@@ -1,7 +1,7 @@
 // PIPELINE TYPES
 // Shapes that move between the pipeline steps. They never reach the browser.
 
-import type { Player, Result } from "../../shared/types.ts";
+import type { Game, Player, Result } from "../../shared/types.ts";
 
 // One finished round of an official Lichess broadcast.
 export interface RoundRef {
@@ -53,4 +53,48 @@ export interface Evaluation {
 // A parsed game with one evaluation per position: the start position first, then the position after each ply.
 export interface AnalysedGame extends ParsedGame {
   evals: Evaluation[];
+}
+
+export type Side = "white" | "black";
+
+export type MomentKind = "blunder" | "turning-point" | "only-move" | "sacrifice" | "time-trouble";
+
+// One notable move of a game. `before` and `after` are the evaluations of the positions on either side of it.
+export interface Moment {
+  kind: MomentKind;
+  // The move, counted in plies from 1. White plays the odd plies.
+  ply: number;
+  side: Side;
+  san: string;
+  uci: string;
+  before: Evaluation;
+  after: Evaluation;
+  // Seconds left on the mover's clock after the move. Null when the PGN has no clock for it.
+  clock: number | null;
+}
+
+export interface Opening {
+  name: string;
+  eco: string;
+  // How many plies of the game appear in master games. The ply after them is the first move out of theory.
+  bookPlies: number;
+}
+
+// How many master games reached a position, and its opening name. The name is null for an unnamed position.
+export interface MasterPosition {
+  games: number;
+  name: string | null;
+}
+
+// The second-best evaluation of the position before a move, keyed by that move's ply. It is the best the engine
+// finds when the move actually played is not allowed.
+export type SecondBest = Record<number, Evaluation>;
+
+// Everything the pipeline knows about one game: the moves and evaluations, the facts found in them, and the
+// content file they become.
+export interface GameSummary {
+  analysed: AnalysedGame;
+  opening: Opening;
+  moments: Moment[];
+  game: Game;
 }

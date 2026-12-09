@@ -1,23 +1,44 @@
 // ROUND REPORT
-// Prints a round and its games to the console, so a run can be checked by eye.
+// Prints a round and its games to the console, with the facts found in each, so a run can be checked by eye.
 
 import type { Player } from "../../shared/types.ts";
-import type { AnalysedGame, Evaluation, RoundRef } from "./types.ts";
+import type { AnalysedGame, Evaluation, GameSummary, Moment, RoundRef } from "./types.ts";
 
 // A forced mate counts as this many centipawns when swings are compared.
 const MATE_CP = 10_000;
 
-export function printRound(round: RoundRef, games: AnalysedGame[]): void {
+export function printRound(round: RoundRef, summaries: GameSummary[]): void {
   console.log(formatRoundLine(round));
-  console.log(formatGameLines(games));
+  console.log(formatGameLines(summaries));
 }
 
 function formatRoundLine(round: RoundRef): string {
   return `\n${round.eventName} · ${round.name} (${round.id})`;
 }
 
-function formatGameLines(games: AnalysedGame[]): string {
-  return games.length === 0 ? "  No finished top-board games." : games.map(formatGameLine).join("\n");
+function formatGameLines(summaries: GameSummary[]): string {
+  return summaries.length === 0 ? "  No finished top-board games." : summaries.map(formatSummary).join("\n");
+}
+
+function formatSummary(summary: GameSummary): string {
+  return `${formatGameLine(summary.analysed)}\n           ${formatFactsLine(summary)}\n${formatMoments(summary)}`;
+}
+
+// The stage, time control, tier and opening, with the number of plies the game stayed in theory.
+function formatFactsLine(summary: GameSummary): string {
+  const { game, opening } = summary;
+  const theory = `${opening.bookPlies} plies in theory`;
+  return `${game.stage} · ${game.timeControl} · ${game.tier} · ${opening.name || "unnamed opening"}, ${theory}`;
+}
+
+function formatMoments(summary: GameSummary): string {
+  if (summary.moments.length === 0) return "           no moments";
+  return summary.moments.map((moment) => `           ${formatMoment(summary.analysed, moment)}`).join("\n");
+}
+
+function formatMoment(game: AnalysedGame, moment: Moment): string {
+  const clock = moment.clock === null ? "" : `, ${Math.round(moment.clock / 60)} min left`;
+  return `${moment.kind} ${formatSwing(game, moment.ply)}${clock}`;
 }
 
 // One game reads as its result, players, move count, how many plies carry a clock, and its id.

@@ -11,10 +11,11 @@ import type { Evaluation } from "./types.ts";
 export class Engine {
   private process: UciProcess | null = null;
 
-  async evaluate(fen: string): Promise<Evaluation> {
+  // With `searchMoves`, given in UCI notation, the engine considers only those moves of the position.
+  async evaluate(fen: string, searchMoves: string[] = []): Promise<Evaluation> {
     const engine = await this.running();
     engine.send(`position fen ${fen}`);
-    const lines = await engine.request(`go depth ${ENGINE_DEPTH}`, "bestmove");
+    const lines = await engine.request(goCommand(searchMoves), "bestmove");
     return readEvaluation(lines, fen);
   }
 
@@ -27,6 +28,11 @@ export class Engine {
     if (!this.process?.alive) this.process = await startEngine();
     return this.process;
   }
+}
+
+function goCommand(searchMoves: string[]): string {
+  const limit = searchMoves.length > 0 ? ` searchmoves ${searchMoves.join(" ")}` : "";
+  return `go depth ${ENGINE_DEPTH}${limit}`;
 }
 
 async function startEngine(): Promise<UciProcess> {

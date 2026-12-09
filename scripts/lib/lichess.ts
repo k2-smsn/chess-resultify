@@ -2,9 +2,9 @@
 // Reads official broadcasts, their rounds and round PGNs. Requests run one at a time, as Lichess asks of API
 // clients. A failed request throws, because without Lichess there is nothing to process.
 
-import { BROADCAST_LIST_SIZE, LICHESS_API } from "../config.ts";
+import { BROADCAST_LIST_SIZE, EXPLORER_API, LICHESS_API } from "../config.ts";
 import { requestText } from "./lichess-http.ts";
-import type { RoundRef } from "./types.ts";
+import type { MasterPosition, RoundRef } from "./types.ts";
 
 // Finished rounds of official broadcasts that ended within the last `lookbackDays`, oldest first.
 export async function fetchRecentRounds(lookbackDays: number, now: number): Promise<RoundRef[]> {
@@ -26,6 +26,13 @@ export function fetchRoundPgn(roundId: string): Promise<string> {
   return requestText(`${LICHESS_API}/broadcast/round/${roundId}.pgn`, "application/x-chess-pgn");
 }
 
+// The master games that reached the position after `moves`, given in UCI notation, and the position's opening name.
+export async function fetchMasterPosition(moves: string[]): Promise<MasterPosition> {
+  const url = `${EXPLORER_API}/masters?play=${moves.join(",")}&moves=0&topGames=0`;
+  const json = JSON.parse(await requestText(url, "application/json")) as ExplorerJson;
+  return { games: json.white + json.draws + json.black, name: json.opening?.name ?? null };
+}
+
 // JSON SHAPES
 // Only the fields the pipeline reads.
 interface TourJson {
@@ -45,6 +52,13 @@ interface RoundJson {
 interface BroadcastJson {
   tour: TourJson;
   rounds: RoundJson[];
+}
+
+interface ExplorerJson {
+  white: number;
+  draws: number;
+  black: number;
+  opening: { eco: string; name: string } | null;
 }
 
 interface RoundPageJson {
