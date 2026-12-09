@@ -27,6 +27,7 @@ export async function buildContent(args: string[]): Promise<void> {
   const rounds = await findRounds(options, batches, ranAt);
   const candidates = rankGames(await loadRounds(rounds), storedIds(batches));
   const picked = await pickWithEngine(candidates, generate);
+  checkAnyPicked(candidates, picked);
   await saveRun(options, batches, ranAt, picked);
   printRun(picked.summaries, candidates.length);
 }
@@ -57,6 +58,15 @@ async function pickWithEngine(candidates: Candidate[], generate: Generate | null
   }
 }
 
+// A run with games to pick that summarised none of them points at a broken setup, such as a missing engine. It
+// fails, so the scheduled job shows the failure and the window of new rounds stays where it was. A run cut short by
+// the Gemini quota before its first game is normal and passes.
+function checkAnyPicked(candidates: Candidate[], picked: PickedGames): void {
+  if (candidates.length > 0 && picked.summaries.length === 0 && !picked.quotaUsedUp) {
+    throw new Error(`Every one of the ${candidates.length} games failed, so nothing was stored.`);
+  }
+}
+
 async function saveRun(options: Options, batches: Batches, ranAt: Date, picked: PickedGames): Promise<void> {
   const games = picked.summaries.map((summary) => summary.game);
   if (!options.ai) return storeFactsOnly(games);
@@ -73,7 +83,8 @@ function movesWindow(options: Options, picked: PickedGames): boolean {
   return options.roundId === null && !picked.quotaUsedUp;
 }
 
-// The process ends with a failure code only when the run as a whole fails, such as when Lichess is unreachable.
+// The process ends with a failure code only when the run as a whole fails, such as when Lichess is unreachable or
+// every game failed.
 buildContent(process.argv.slice(2)).catch((error: unknown) => {
   console.error((error as Error).message);
   process.exitCode = 1;
