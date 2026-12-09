@@ -1,0 +1,37 @@
+// PIPELINE SETTINGS
+// Every tunable of the content pipeline lives here, so a change is a one-line edit.
+
+import type { Tier } from "../shared/types.ts";
+
+// LICHESS
+// Only the top boards of each round are summarised, because they carry the games readers care about.
+export const TOP_BOARDS = 3;
+// How far back the daily run looks for finished rounds.
+export const LOOKBACK_DAYS = 7;
+export const LICHESS_API = "https://lichess.org/api";
+
+// ENGINE
+export const ENGINE_DEPTH = 18;
+
+// GEMINI
+// The current Flash model on the free tier. Changing models is a one-line swap.
+export const GEMINI_MODEL = "gemini-2.5-flash";
+
+// SECTIONS
+export const MAX_SECTIONS = 10;
+export const MAX_MOMENTS = 8;
+
+// TIERS
+// A game's score is the sum of its moment points. The thresholds are educated guesses until they are tuned
+// against a hand-labelled set of games. A score at or above a threshold reaches that tier.
+export const TIER_THRESHOLDS: Record<Exclude<Tier, "grey">, number> = {
+  blue: 2,
+  green: 5,
+  gold: 9,
+};
+
+// CONTENT
+// The Home board keeps this many days of results.
+export const INDEX_DAYS = 30;
+export const CONTENT_DIR = "public/content";
+export const EVALS_DIR = "data/evals";
