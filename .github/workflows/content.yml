@@ -1,0 +1,71 @@
+# CONTENT
+# Writes the day's game summaries and commits them, and the host then rebuilds the site from the new commit. The
+# schedule runs once a day at 06:00 UTC, and "Run workflow" on the Actions tab starts a manual run, which fills its
+# own small queue of batches.
+
+name: content
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+# Two runs at once would both read the same batches and push over each other, so a new run waits for the one before
+# it instead of cancelling it.
+concurrency:
+  group: content
+  cancel-in-progress: false
+
+# The job pushes the new content back to the repository.
+permissions:
+  contents: write
+
+jobs:
+  content:
+    runs-on: ubuntu-24.04
+    # Ten games take about an hour, plus waits for the Lichess and Gemini rate limits.
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      # The Ubuntu package puts the binary in `/usr/games`, which is not on the path, so the pipeline is given its
+      # full path through `STOCKFISH_PATH`.
+      - name: Install Stockfish
+        run: sudo apt-get update && sudo apt-get install -y stockfish
+
+      - name: Write the summaries
+        env:
+          STOCKFISH_PATH: /usr/games/stockfish
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LICHESS_TOKEN: ${{ secrets.LICHESS_TOKEN }}
+          RUN_KIND: ${{ github.event_name }}
+        run: |
+          if [ "$RUN_KIND" = "workflow_dispatch" ]; then
+            npm run content -- --manual
+          else
+            npm run content
+          fi
+
+      # Only the content files are committed, deleted ones included. A run that stored nothing leaves them unchanged
+      # and commits nothing. The folders are made first, because `git add` stops on a path that does not exist, as
+      # before the first stored game. The rebase picks up any commit pushed while the job ran.
+      - name: Commit the content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data public/content
+          git add data public/content
+          if git diff --cached --quiet; then
+            echo "No new content."
+            exit 0
+          fi
+          git commit -m "chore(content): add the games of $(date -u +%F)"
+          git pull --rebase
+          git push
