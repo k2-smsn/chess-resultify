@@ -4,10 +4,11 @@
 // the link.
 
 import { Link } from "react-router-dom";
-import type { GameRow, Player } from "../../shared/types.ts";
-import { resultLabel, shortName } from "../../shared/labels.ts";
+import type { GameRow } from "../../shared/types.ts";
+import { resultLabel } from "../../shared/labels.ts";
 import { timeControlTag, winnerOf } from "../lib/labels.ts";
 import { MustReadMeter } from "./MustReadMeter.tsx";
+import { PlayerName } from "./PlayerName.tsx";
 
 interface ResultRowProps {
   row: GameRow;
@@ -46,11 +47,3 @@ function RowContent({ row }: { row: GameRow }) {
   );
 }
 
-// The full name is kept as a tooltip, because the row shows only the surname.
-function PlayerName({ player, won }: { player: Player; won: boolean }) {
-  return (
-    <span className={won ? "player winner" : "player"} title={player.name}>
-      {shortName(player)}
-    </span>
-  );
-}

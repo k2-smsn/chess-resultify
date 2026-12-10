@@ -228,6 +228,79 @@ a {
   }
 }
 
+/* GAME CARDS
+   The Home board shows each game as a card. A coloured edge repeats the card's tier, so the must-read games stand
+   out while scrolling. Phones show one column, wider screens two. */
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 0.75rem 0.875rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--tier);
+  border-radius: 0.5rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.card:hover,
+.card:focus-visible {
+  background: var(--hover);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-result {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.25rem;
+}
+
+.card-players {
+  font-size: 1.0625rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-event {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* The verdict is cut after three lines, so every card stays about the same height. */
+.card-verdict {
+  margin-top: 0.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+@media (min-width: 48rem) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 /* MUST-READ METER */
 .meter {
   display: inline-flex;

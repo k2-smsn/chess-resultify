@@ -1,12 +1,12 @@
 // HOME
-// The results board: every stored game, grouped by day, newest first. A single chip narrows it to must-read games.
+// The results board: every stored game as a card, grouped by day, newest first. A single chip narrows it to must-read games.
 // The chip lives in the URL, so a filtered board can be bookmarked or shared. Before the first content run there is
 // no index file, and the board is simply empty.
 
 import { useSearchParams } from "react-router-dom";
 import type { GameRow, Index } from "../../shared/types.ts";
 import { ContentView } from "../components/ContentView.tsx";
-import { RowGroups } from "../components/RowGroups.tsx";
+import { CardGroups } from "../components/CardGroups.tsx";
 import { indexPath } from "../lib/content.ts";
 import { groupByDay } from "../lib/group-rows.ts";
 import { useContent } from "../lib/use-content.ts";
@@ -43,7 +43,7 @@ function FilterChip({ active, onToggle }: { active: boolean; onToggle: () => voi
 
 function ResultsBoard({ rows }: { rows: GameRow[] }) {
   if (rows.length === 0) return <p className="notice">No games to show yet. New results arrive every morning.</p>;
-  return <RowGroups groups={groupByDay(rows, new Date())} />;
+  return <CardGroups groups={groupByDay(rows, new Date())} />;
 }
 
 function toggledParams(active: boolean): Record<string, string> {
