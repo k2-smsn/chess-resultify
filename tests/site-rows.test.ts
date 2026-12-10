@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { GameRow } from "../shared/types.ts";
-import { groupByDay, groupByStage } from "../src/lib/group-rows.ts";
+import { groupByStage } from "../src/lib/group-rows.ts";
 import { resultLabel, shortName } from "../shared/labels.ts";
 import { dayLabel, timeControlTag, winnerOf } from "../src/lib/labels.ts";
 
@@ -21,16 +21,6 @@ function row(id: string, date: string, stage: string): GameRow {
 }
 
 const TODAY = new Date("2026-12-09T06:00:00Z");
-
-describe("groupByDay", () => {
-  it("groups rows by day in the order they come", () => {
-    const groups = groupByDay([row("a", "2026-12-08", "Round 2"), row("b", "2026-12-08", "Round 1"), row("c", "2026-12-07", "Round 1")], TODAY);
-    expect(groups.map((group) => [group.label, group.rows.map((r) => r.id)])).toEqual([
-      ["Tue 8 Dec", ["a", "b"]],
-      ["Mon 7 Dec", ["c"]],
-    ]);
-  });
-});
 
 describe("groupByStage", () => {
   it("puts the final first, then tiebreaks, the knockout stages and rounds from the highest down", () => {

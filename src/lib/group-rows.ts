@@ -1,18 +1,12 @@
 // GROUP ROWS
-// Splits a list of result rows into the headed groups a page shows: by day on Home, by stage on an event page.
+// Splits a list of result rows into the headed groups an event page shows, one per stage.
 
 import type { GameRow } from "../../shared/types.ts";
-import { dayLabel } from "./labels.ts";
 import { sortByStage, stageFamily } from "./stage-order.ts";
 
 export interface RowGroup {
   label: string;
   rows: GameRow[];
-}
-
-// The rows come newest day first from the index, so days are grouped in the order they appear.
-export function groupByDay(rows: GameRow[], today: Date): RowGroup[] {
-  return groupConsecutive(rows, (row) => dayLabel(row.date, today));
 }
 
 export function groupByStage(rows: GameRow[]): RowGroup[] {

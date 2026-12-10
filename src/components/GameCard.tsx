@@ -1,16 +1,16 @@
 // GAME CARD
 // One game as a card on the Home board. It reads top to bottom in the same order as a result row: the result and
-// the must-read meter, the players, the event and stage, then the verdict, so the outcome is clear before any
+// the must-read meter, the players, the event and stage, the verdict, then the date, so the outcome is clear before any
 // text. The whole card is one link to the game.
 
 import { Link } from "react-router-dom";
 import type { GameRow } from "../../shared/types.ts";
 import { resultLabel } from "../../shared/labels.ts";
-import { timeControlTag, winnerOf } from "../lib/labels.ts";
+import { dayLabel, timeControlTag, winnerOf } from "../lib/labels.ts";
 import { MustReadMeter } from "./MustReadMeter.tsx";
 import { PlayerName } from "./PlayerName.tsx";
 
-export function GameCard({ row }: { row: GameRow }) {
+export function GameCard({ row, today }: { row: GameRow; today: Date }) {
   const winner = winnerOf(row.result);
   const tag = timeControlTag(row.timeControl);
   return (
@@ -31,6 +31,7 @@ export function GameCard({ row }: { row: GameRow }) {
         </span>
       </span>
       <span className="card-verdict">{row.verdict}</span>
+      <span className="card-date">{dayLabel(row.date, today)}</span>
     </Link>
   );
 }

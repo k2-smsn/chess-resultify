@@ -1,14 +1,13 @@
 // HOME
-// The results board: every stored game as a card, grouped by day, newest first. A single chip narrows it to must-read games.
+// The results board: every stored game as a card in one grid, newest first. A single chip narrows it to must-read games.
 // The chip lives in the URL, so a filtered board can be bookmarked or shared. Before the first content run there is
 // no index file, and the board is simply empty.
 
 import { useSearchParams } from "react-router-dom";
 import type { GameRow, Index } from "../../shared/types.ts";
 import { ContentView } from "../components/ContentView.tsx";
-import { CardGroups } from "../components/CardGroups.tsx";
+import { CardGrid } from "../components/CardGrid.tsx";
 import { indexPath } from "../lib/content.ts";
-import { groupByDay } from "../lib/group-rows.ts";
 import { useContent } from "../lib/use-content.ts";
 import { SITE_TITLE } from "../../shared/titles.ts";
 import { useTitle } from "../lib/use-title.ts";
@@ -21,7 +20,7 @@ export function HomePage() {
   const index = useContent<Index>(indexPath());
   useTitle(SITE_TITLE);
   return (
-    <main className="page">
+    <main className="page page-wide">
       <h1 className="visually-hidden">Latest results</h1>
       <FilterChip active={mustReadOnly} onToggle={() => setParams(toggledParams(mustReadOnly), { replace: true })} />
       <ContentView state={index} missing={<ResultsBoard rows={[]} />}>
@@ -43,7 +42,7 @@ function FilterChip({ active, onToggle }: { active: boolean; onToggle: () => voi
 
 function ResultsBoard({ rows }: { rows: GameRow[] }) {
   if (rows.length === 0) return <p className="notice">No games to show yet. New results arrive every morning.</p>;
-  return <CardGroups groups={groupByDay(rows, new Date())} />;
+  return <CardGrid rows={rows} />;
 }
 
 function toggledParams(active: boolean): Record<string, string> {

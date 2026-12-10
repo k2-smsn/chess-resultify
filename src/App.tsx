@@ -5,6 +5,7 @@
 import { lazy, Suspense, useEffect } from "react";
 import { Link, Route, Routes, useLocation, useNavigationType } from "react-router-dom";
 import { LoadErrorBoundary } from "./components/LoadErrorBoundary.tsx";
+import { Logo } from "./components/Logo.tsx";
 import { EventPage } from "./pages/EventPage.tsx";
 import { HomePage } from "./pages/HomePage.tsx";
 import { NotFound } from "./pages/NotFound.tsx";
@@ -51,10 +52,15 @@ function NotFoundPage() {
 function SiteHeader() {
   return (
     <header className="site-header">
-      <Link to="/" className="brand">
-        Resultify
-      </Link>
-      <span className="tagline">Elite chess results, each readable in two minutes</span>
+      <div className="site-header-inner">
+        <Link to="/" className="brand" aria-label="Resultify home">
+          <Logo />
+          <span className="brand-name">
+            Result<span className="brand-accent">ify</span>
+          </span>
+        </Link>
+        <span className="tagline">Elite chess results, each readable in two minutes</span>
+      </div>
     </header>
   );
 }
