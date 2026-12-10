@@ -1,0 +1,72 @@
+{
+  "id": "JCsNRDzc",
+  "eventId": "qfkdt8mn",
+  "eventName": "FIDE World Chess Championship 2026",
+  "date": "2026-11-11",
+  "round": "Game 11",
+  "stage": "Game 11",
+  "white": {
+    "name": "Sindarov, Javokhir",
+    "rating": 2782,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Gukesh D",
+    "rating": 2710,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "blue",
+  "readMinutes": 1,
+  "verdict": "Gukesh converted a rook endgame with steady technique, making this game a solid display of endgame play worth studying.",
+  "keywords": [
+    {
+      "text": "rook endgame",
+      "tier": "blue"
+    },
+    {
+      "text": "solid display",
+      "tier": "blue"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Departing From Theory",
+      "body": "White played 7.Qe1, stepping away from known theory. The position leveled out to near equality.",
+      "ply": 13,
+      "fen": "r2qkb1r/pp1nppp1/2p2n1p/3p1b2/8/2NP1NP1/PPP1PPBP/R1B1QRK1 b kq - 1 7",
+      "move": "Qe1",
+      "arrow": [
+        "d1",
+        "e1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Finding the Only Defense",
+      "body": "Under pressure in the endgame, White found 48.Rc6+. It was the only move to hold the defense.",
+      "ply": 95,
+      "fen": "8/p7/2R1kp2/P2rp1p1/6P1/4P3/5K2/8 b - - 3 48",
+      "move": "Rc6+",
+      "arrow": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Black Clinches the Victory",
+      "body": "Black played 68...Kf4, reaching an evaluation of more than six pawns in Black's favor. Black was completely winning, concluding the battle.",
+      "ply": 136,
+      "fen": "8/8/8/R5p1/5k2/p7/r7/6K1 w - - 2 69",
+      "move": "Kf4",
+      "arrow": [
+        "g4",
+        "f4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc"
+}

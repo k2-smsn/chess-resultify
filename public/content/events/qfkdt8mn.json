@@ -1,0 +1,133 @@
+{
+  "id": "qfkdt8mn",
+  "name": "FIDE World Chess Championship 2026",
+  "url": "https://lichess.org/broadcast/-/qfkdt8mn",
+  "games": [
+    {
+      "id": "sD9adieq",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 7",
+      "white": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "This quiet French Exchange ended in a peaceful draw without serious winning chances, making it an easy game to skip."
+    },
+    {
+      "id": "mnKMvPYn",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 8",
+      "white": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "Skip this uneventful draw where early trades led directly to a completely dead bishop endgame."
+    },
+    {
+      "id": "ACwXN5MX",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 9",
+      "white": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A dramatic championship battle ended in a draw after 32.e5 blundered away a winning advantage, making this a must read contest."
+    },
+    {
+      "id": "nC4lSdLF",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 10",
+      "white": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "Sharp defensive sacrifices secured a fighting draw, making this tense battle well worth reading."
+    },
+    {
+      "id": "JCsNRDzc",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 11",
+      "white": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "Gukesh converted a rook endgame with steady technique, making this game a solid display of endgame play worth studying."
+    },
+    {
+      "id": "AiVxfFne",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 12",
+      "white": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Sindarov seized victory after Gukesh blundered in time trouble, making this tense championship encounter a must read."
+    }
+  ]
+}

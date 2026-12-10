@@ -1,0 +1,72 @@
+{
+  "id": "mnKMvPYn",
+  "eventId": "qfkdt8mn",
+  "eventName": "FIDE World Chess Championship 2026",
+  "date": "2026-11-11",
+  "round": "Game 8",
+  "stage": "Game 8",
+  "white": {
+    "name": "Gukesh D",
+    "rating": 2710,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Sindarov, Javokhir",
+    "rating": 2782,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "Skip this uneventful draw where early trades led directly to a completely dead bishop endgame.",
+  "keywords": [
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "bishop endgame",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black leaves theory with 7...g6",
+      "body": "Black plays 7...g6, the first move out of theory. The position remains roughly equal, with White holding a slight edge.",
+      "ply": 14,
+      "fen": "r2qkb1r/p2ppp1p/1pn2np1/2p5/2P5/1P3PP1/PB1P1PBP/RN1QK2R w KQkq - 0 8",
+      "move": "g6",
+      "arrow": [
+        "g7",
+        "g6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White plays only move 15.Kb1",
+      "body": "Facing a check on the c-file, 15.Kb1 is the only move that holds the position. Black remains slightly better by about half a pawn.",
+      "ply": 29,
+      "fen": "2r2rk1/p3ppbp/1p3np1/3q4/3Q4/1P3PP1/PB3PBP/1K1R3R b - - 3 15",
+      "move": "Kb1",
+      "arrow": [
+        "c1",
+        "b1"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Draw reached with 41.Bg8",
+      "body": "White plays 41.Bg8 in a completely equal endgame with opposite-colored bishops. Neither player can make progress, concluding the game in a dead draw.",
+      "ply": 81,
+      "fen": "6B1/2b4p/5kp1/p4p2/Pp3P2/1P3K1P/8/8 b - - 3 41",
+      "move": "Bg8",
+      "arrow": [
+        "c4",
+        "g8"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn"
+}

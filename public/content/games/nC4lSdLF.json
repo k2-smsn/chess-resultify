@@ -1,0 +1,108 @@
+{
+  "id": "nC4lSdLF",
+  "eventId": "qfkdt8mn",
+  "eventName": "FIDE World Chess Championship 2026",
+  "date": "2026-11-11",
+  "round": "Game 10",
+  "stage": "Game 10",
+  "white": {
+    "name": "Gukesh D",
+    "rating": 2710,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Sindarov, Javokhir",
+    "rating": 2782,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "green",
+  "readMinutes": 1,
+  "verdict": "Sharp defensive sacrifices secured a fighting draw, making this tense battle well worth reading.",
+  "keywords": [
+    {
+      "text": "defensive sacrifices",
+      "tier": "green"
+    },
+    {
+      "text": "fighting draw",
+      "tier": "green"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White Steps Out of Theory",
+      "body": "White departs from established lines with 8.Qe2. The position stays roughly level with a slight edge for White.",
+      "ply": 15,
+      "fen": "r1bqk2r/ppp1bppp/2np4/8/8/2P1BN2/PPP1QPPP/R3KB1R b KQkq - 4 8",
+      "move": "Qe2",
+      "arrow": [
+        "d1",
+        "e2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Sacrifices the Exchange",
+      "body": "Black offers an exchange sacrifice with 22...Rxe3. White retains only a small plus after the capture.",
+      "ply": 44,
+      "fen": "1r3k2/ppp2pp1/2np1q2/8/8/2PBr1Q1/PPP2PP1/1K5R w - - 0 23",
+      "move": "Rxe3",
+      "arrow": [
+        "e8",
+        "e3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "The Sole Defensive Move",
+      "body": "Faced with White's pawn push, Black finds the only move 25...Qe6. Any other choice would surrender a decisive advantage.",
+      "ply": 50,
+      "fen": "4rk2/ppp2pp1/2npq3/8/4BP2/2P1Q3/PPP3P1/1K5R w - - 1 26",
+      "move": "Qe6",
+      "arrow": [
+        "e5",
+        "e6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Another Precise Retreat",
+      "body": "Black responds to 26.f5 with 26...Qe5, the single move that holds the position.",
+      "ply": 52,
+      "fen": "4rk2/ppp2pp1/2np4/4qP2/4B3/2P1Q3/PPP3P1/1K5R w - - 1 27",
+      "move": "Qe5",
+      "arrow": [
+        "e6",
+        "e5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Sacrificing the Rook",
+      "body": "Black steps into equality with 42...Kd6, offering the rook as a sacrifice. The game remains completely level at 0.00.",
+      "ply": 84,
+      "fen": "4r3/pp3Q2/2nk4/3p4/P1p4R/2P5/KPq3P1/5B2 w - - 1 43",
+      "move": "Kd6",
+      "arrow": [
+        "d7",
+        "d6"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Peace Agreed After Queen Capture",
+      "body": "White takes the offered rook with 43.Qxe8. The players agreed to a draw in a completely equal position.",
+      "ply": 85,
+      "fen": "4Q3/pp6/2nk4/3p4/P1p4R/2P5/KPq3P1/5B2 b - - 0 43",
+      "move": "Qxe8",
+      "arrow": [
+        "f7",
+        "e8"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
+}

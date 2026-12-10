@@ -1,0 +1,96 @@
+{
+  "id": "Gqylu1zI",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-05",
+  "round": "Round 5",
+  "stage": "Round 5",
+  "white": {
+    "name": "Sarana, Alexey",
+    "rating": 2684,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Esipenko, Andrey",
+    "rating": 2684,
+    "title": "GM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "green",
+  "readMinutes": 1,
+  "verdict": "A fatal endgame blunder decided this interesting duel, making it well worth a look for club players.",
+  "keywords": [
+    {
+      "text": "fatal endgame blunder",
+      "tier": "green"
+    },
+    {
+      "text": "well worth a look",
+      "tier": "green"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Out of book early",
+      "body": "White plays 11.Qxc4 to leave book theory. The move maintains a slight edge for White in a complex position.",
+      "ply": 21,
+      "fen": "r1b2rk1/ppp2pp1/2n1p2p/5q2/1bQP4/2N1PN2/PP2BPPP/R3K2R b KQ - 0 11",
+      "move": "Qxc4",
+      "arrow": [
+        "b5",
+        "c4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Finding the only move",
+      "body": "Black finds 13...a6, which is the only move to hold the balance. White keeps only a small plus.",
+      "ply": 26,
+      "fen": "r1b2rk1/1pp2pp1/p1n1p2p/1N6/1bQP4/4PN2/Pq2BPPP/R4RK1 w - - 0 14",
+      "move": "a6",
+      "arrow": [
+        "a7",
+        "a6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Time trouble slip",
+      "body": "In time trouble with 8:20 on the clock, Black plays 26...Bc5 rather than 26...a5. This increases White's advantage to more than a pawn.",
+      "ply": 52,
+      "fen": "5qk1/rp3pp1/p1n1r2p/2bN4/P7/4PN2/2Q2PPP/1R1R2K1 w - - 1 27",
+      "move": "Bc5",
+      "arrow": [
+        "d6",
+        "c5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Decisive blunder",
+      "body": "Black blunders with 51...Nc5 when 51...Nd6 was necessary. This error destroys Black's defenses and leaves White completely winning at +8.89.",
+      "ply": 102,
+      "fen": "6k1/5pp1/7p/1rnN4/qp1R4/4P2P/5PP1/1Q5K w - - 4 52",
+      "move": "Nc5",
+      "arrow": [
+        "b7",
+        "c5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "The final blow",
+      "body": "White plays 52.Nb6, cementing a decisive advantage and bringing the game to a close.",
+      "ply": 103,
+      "fen": "6k1/5pp1/1N5p/1rn5/qp1R4/4P2P/5PP1/1Q5K b - - 5 52",
+      "move": "Nb6",
+      "arrow": [
+        "d5",
+        "b6"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-5/Pt7ZgwLt/Gqylu1zI"
+}

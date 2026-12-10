@@ -1,0 +1,60 @@
+{
+  "id": "sD9adieq",
+  "eventId": "qfkdt8mn",
+  "eventName": "FIDE World Chess Championship 2026",
+  "date": "2026-11-11",
+  "round": "Game 7",
+  "stage": "Game 7",
+  "white": {
+    "name": "Sindarov, Javokhir",
+    "rating": 2782,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Gukesh D",
+    "rating": 2710,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "This quiet French Exchange ended in a peaceful draw without serious winning chances, making it an easy game to skip.",
+  "keywords": [
+    {
+      "text": "peaceful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "easy game to skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Out of theory with 6...Ng6",
+      "body": "Black deviates from theory with 6...Ng6. The position remains essentially equal.",
+      "ply": 12,
+      "fen": "r1bqkb1r/ppp2ppp/2n3n1/3p4/3P4/2N2N1P/PPP2PP1/R1BQKB1R w KQkq - 1 7",
+      "move": "Ng6",
+      "arrow": [
+        "e7",
+        "g6"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Drawn finish with 48...Nf4",
+      "body": "Black plays 48...Nf4 to secure the draw. Neither side made progress in the balanced endgame.",
+      "ply": 96,
+      "fen": "8/5k2/2R5/p7/4Rn2/P7/KPP2r2/7r w - - 6 49",
+      "move": "Nf4",
+      "arrow": [
+        "e6",
+        "f4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-7/OZYNuhhF/sD9adieq"
+}

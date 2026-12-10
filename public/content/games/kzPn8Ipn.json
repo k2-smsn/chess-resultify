@@ -1,0 +1,112 @@
+{
+  "id": "kzPn8Ipn",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-08",
+  "round": "Round 8",
+  "stage": "Round 8",
+  "white": {
+    "name": "Martirosyan, Haik M.",
+    "rating": 2695,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Karthikeyan, Murali",
+    "rating": 2655,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 1,
+  "verdict": "A sharp battle turned when White blundered with 35.Nf4, allowing Black to dominate the endgame in a must-read contest.",
+  "keywords": [
+    {
+      "text": "sharp battle",
+      "tier": "gold"
+    },
+    {
+      "text": "blundered with 35.Nf4",
+      "tier": "gold"
+    },
+    {
+      "text": "must-read contest",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black leaves book",
+      "body": "Black retreats the queen with 10...Qd8, stepping away from known theory. The position remains nearly equal.",
+      "ply": 20,
+      "fen": "rnbq1rk1/pp3pb1/2p1p1pp/3pP3/2PP4/2N2N2/PP1Q1PPP/R3KB1R w KQ - 1 11",
+      "move": "Qd8",
+      "arrow": [
+        "f6",
+        "d8"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A slip by Black",
+      "body": "Black chooses 14...Qe7 instead of 14...Nb6. This turning point gives White an advantage of over two pawns.",
+      "ply": 28,
+      "fen": "r1b2rk1/pp1nq1b1/2p1Pppp/3p4/3P4/2NB1N2/PP1Q1PPP/3RK2R w K - 1 15",
+      "move": "Qe7",
+      "arrow": [
+        "d8",
+        "e7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White blunders the advantage away",
+      "body": "Instead of castling with 15.O-O, White grabs a pawn with 15.Bxg6. This blunder cuts White's advantage back down to near equality.",
+      "ply": 29,
+      "fen": "r1b2rk1/pp1nq1b1/2p1PpBp/3p4/3P4/2N2N2/PP1Q1PPP/3RK2R b K - 0 15",
+      "move": "Bxg6",
+      "arrow": [
+        "d3",
+        "g6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Holding the line with 17.Nh4",
+      "body": "Facing attacks on the bishop, White finds 17.Nh4. It is the only move that keeps the position balanced.",
+      "ply": 33,
+      "fen": "r1b2rk1/pp1n2b1/2p1q1Bp/3p1p2/3P3N/8/PP1QNPPP/3RK2R b K - 1 17",
+      "move": "Nh4",
+      "arrow": [
+        "f3",
+        "h4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Decisive blunder on move 35",
+      "body": "White plays 35.Nf4, missing the better 35.Bh5. Black responds with 35...Rxd4, leaving Black winning by four pawns.",
+      "ply": 69,
+      "fen": "8/1p1br3/2p2k1p/p2p1pn1/Pr1P1N2/1P1R1BP1/5P1P/3R2K1 b - - 8 35",
+      "move": "Nf4",
+      "arrow": [
+        "g2",
+        "f4"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Black seals the victory",
+      "body": "Black pushes 53...b5, leaving White helpless against the advancing queenside pawns. Black is completely winning at -6.48.",
+      "ply": 106,
+      "fen": "8/5k2/7p/1pp2p2/2n5/p1N2PP1/2K4P/8 w - - 0 54",
+      "move": "b5",
+      "arrow": [
+        "b6",
+        "b5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-8/vmkHxJXK/kzPn8Ipn"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "ACwXN5MX",
+  "eventId": "qfkdt8mn",
+  "eventName": "FIDE World Chess Championship 2026",
+  "date": "2026-11-11",
+  "round": "Game 9",
+  "stage": "Game 9",
+  "white": {
+    "name": "Sindarov, Javokhir",
+    "rating": 2782,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Gukesh D",
+    "rating": 2710,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "A dramatic championship battle ended in a draw after 32.e5 blundered away a winning advantage, making this a must read contest.",
+  "keywords": [
+    {
+      "text": "draw",
+      "tier": "gold"
+    },
+    {
+      "text": "blundered away a winning advantage",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "First Move Out of Theory",
+      "body": "White steps out of theory with 10.a3. The position remains roughly equal.",
+      "ply": 19,
+      "fen": "r2qk1nr/1b1nppb1/p2p2pp/1pp5/3PP1PP/P1N1BP2/1PPQN3/R3KB1R b KQkq - 0 10",
+      "move": "a3",
+      "arrow": [
+        "a2",
+        "a3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Advantage Slips with 24.Nf1",
+      "body": "White plays 24.Nf1, a turning point that loses some of the advantage instead of choosing 24.Nxb4. The evaluation falls from +1.78 to +0.93.",
+      "ply": 47,
+      "fen": "7b/2qkp3/r2p1np1/6p1/ppnPP3/3QBP2/NPP5/1KR2N2 b - - 1 24",
+      "move": "Nf1",
+      "arrow": [
+        "g3",
+        "f1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black in Time Trouble",
+      "body": "In time trouble with 11:26 on the clock, Black plays 24...Ra5 rather than 24...Rb6. This allows White's advantage to grow to +1.67.",
+      "ply": 48,
+      "fen": "7b/2qkp3/3p1np1/r5p1/ppnPP3/3QBP2/NPP5/1KR2N2 w - - 2 25",
+      "move": "Ra5",
+      "arrow": [
+        "a6",
+        "a5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Low on Time",
+      "body": "Low on time with 7:07 remaining, White plays 26.Bxb4 instead of 26.Nxb4. This causes White's advantage to slip from +1.01 to +0.29.",
+      "ply": 51,
+      "fen": "7b/2qkp3/3p2p1/r5pn/pBnPP3/3Q1P2/NPP5/1KR2N2 b - - 0 26",
+      "move": "Bxb4",
+      "arrow": [
+        "d2",
+        "b4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Turning Point on 27...Nxd2+",
+      "body": "Black plays 27...Nxd2+, a turning point that hands White a clear advantage of +1.83. The engine preferred 27...Rc8.",
+      "ply": 54,
+      "fen": "r6b/2qkp3/3p2p1/6pn/pB1PP3/3Q1P2/NPPn4/1KR5 w - - 0 28",
+      "move": "Nxd2+",
+      "arrow": [
+        "c4",
+        "d2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Blunder with 32.e5",
+      "body": "With White winning at +2.97, 32.e5 is a blunder that throws away most of the advantage down to +0.38. White should have played 32.Qc4.",
+      "ply": 63,
+      "fen": "r6b/3k4/1q1p2p1/4P1Bn/1P1p4/p1PQ1P2/N7/1KR5 b - - 0 32",
+      "move": "e5",
+      "arrow": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Only Move Holds the Position",
+      "body": "Black finds 33...Qe6, the only move to hold the position.",
+      "ply": 66,
+      "fen": "r6b/3k4/4q1p1/4p1Bn/1PQp4/p1P2P2/N7/1KR5 w - - 2 34",
+      "move": "Qe6",
+      "arrow": [
+        "b6",
+        "e6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Defends with 34...Qc6",
+      "body": "Black responds with 34...Qc6, which is the only move to keep the balance.",
+      "ply": 68,
+      "fen": "r6b/3k4/2q3p1/1Q2p1Bn/1P1p4/p1P2P2/N7/1KR5 w - - 4 35",
+      "move": "Qc6",
+      "arrow": [
+        "e6",
+        "c6"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Peace Signed with 41.Rd3",
+      "body": "White plays 41.Rd3 in an equal position, and the game ends in a draw.",
+      "ply": 81,
+      "fen": "r7/4k3/4n1p1/4b3/1P6/p2RBP2/N1K5/8 b - - 7 41",
+      "move": "Rd3",
+      "arrow": [
+        "d1",
+        "d3"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
+}

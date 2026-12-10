@@ -1,0 +1,96 @@
+{
+  "id": "AiVxfFne",
+  "eventId": "qfkdt8mn",
+  "eventName": "FIDE World Chess Championship 2026",
+  "date": "2026-11-11",
+  "round": "Game 12",
+  "stage": "Game 12",
+  "white": {
+    "name": "Gukesh D",
+    "rating": 2710,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Sindarov, Javokhir",
+    "rating": 2782,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 1,
+  "verdict": "Sindarov seized victory after Gukesh blundered in time trouble, making this tense championship encounter a must read.",
+  "keywords": [
+    {
+      "text": "blundered in time trouble",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White leaves theory early",
+      "body": "With 8.Qd5, White departs from established book lines. The position remains roughly balanced with a slight edge for White.",
+      "ply": 15,
+      "fen": "r2qkb1r/ppp2ppp/2np4/3Q1b2/8/2P1BN2/PPP2PPP/R3KB1R b KQkq - 4 8",
+      "move": "Qd5",
+      "arrow": [
+        "d1",
+        "d5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White concedes ground",
+      "body": "White plays 27.c3, a turning point that increases Black's advantage. The engine preferred 27.Kc1 instead.",
+      "ply": 53,
+      "fen": "1k2r1r1/1pp2p2/p1bpq1p1/4b2p/2PB2PP/1PPB1P1R/P2K1Q2/6R1 b - - 0 27",
+      "move": "c3",
+      "arrow": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black lets White back in",
+      "body": "Black responds with 27...Bf4+, a turning point that gives away much of the lead. The engine favored 27...hxg4.",
+      "ply": 54,
+      "fen": "1k2r1r1/1pp2p2/p1bpq1p1/7p/2PB1bPP/1PPB1P1R/P2K1Q2/6R1 w - - 1 28",
+      "move": "Bf4+",
+      "arrow": [
+        "e5",
+        "f4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Blunder under time pressure",
+      "body": "Low on the clock with 7:55 remaining, White blunders with 32.Qg2 instead of finding 32.b4. This hands Black a decisive advantage.",
+      "ply": 63,
+      "fen": "1k2r3/1ppbrpR1/p2pq3/7p/2PB1b1P/1PPB1P2/P1K3Q1/7R b - - 3 32",
+      "move": "Qg2",
+      "arrow": [
+        "f2",
+        "g2"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Decisive queen check",
+      "body": "Black plays 33...Qe2+, leaving Black completely winning and ending the game.",
+      "ply": 66,
+      "fen": "1k2r3/1p1brpR1/p2p4/2p4p/2P2b1P/1PPB1P2/P1K1qBQ1/7R w - - 2 34",
+      "move": "Qe2+",
+      "arrow": [
+        "e6",
+        "e2"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne"
+}

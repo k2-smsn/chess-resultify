@@ -1,0 +1,108 @@
+{
+  "id": "Og0UBI1D",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-09",
+  "round": "Round 9",
+  "stage": "Round 9",
+  "white": {
+    "name": "Sarana, Alexey",
+    "rating": 2684,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Martirosyan, Haik M.",
+    "rating": 2695,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "green",
+  "readMinutes": 1,
+  "verdict": "Mutual queen-race complications and traded blunders around move 30 make this drawn tactical battle well worth reading.",
+  "keywords": [
+    {
+      "text": "traded blunders",
+      "tier": "green"
+    },
+    {
+      "text": "drawn tactical battle",
+      "tier": "green"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White leaves book",
+      "body": "Sarana deviates from established theory with 14.Rfd1. The position remains balanced at +0.21.",
+      "ply": 27,
+      "fen": "r1b1r1k1/p2nqpp1/1pp2n1p/3p4/3P4/2NBP3/PPQN1PPP/2RR2K1 b - - 1 14",
+      "move": "Rfd1",
+      "arrow": [
+        "f1",
+        "d1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "An essential retreat",
+      "body": "White plays 28.Rb5, which is the only move to hold the position.",
+      "ply": 55,
+      "fen": "4r3/2r2pk1/1p3npp/pR2N3/3P4/q3P3/5PPP/1Q1R2K1 b - - 6 28",
+      "move": "Rb5",
+      "arrow": [
+        "d5",
+        "b5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Sarana stumbles",
+      "body": "White errs with 30.h4 instead of 30.Rxb6. This blunder leaves Black nearly three pawns ahead at -2.71.",
+      "ply": 59,
+      "fen": "2r5/2r2pk1/1p3npp/p3N3/q2P3P/1R2P3/5PP1/1Q1R2K1 b - - 0 30",
+      "move": "h4",
+      "arrow": [
+        "h2",
+        "h4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Martirosyan lets it slip",
+      "body": "Black immediately blunders back with 30...Rc1 instead of the winning 30...Ne4. This throws away most of the advantage.",
+      "ply": 60,
+      "fen": "2r5/5pk1/1p3npp/p3N3/q2P3P/1R2P3/5PP1/1QrR2K1 w - - 1 31",
+      "move": "Rc1",
+      "arrow": [
+        "c7",
+        "c1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "The only escape check",
+      "body": "Under heavy pressure on the kingside, Black finds 34...Ng4+. It is the only move to hold the balance.",
+      "ply": 68,
+      "fen": "8/5pk1/1p4pp/p3N3/2QP2nP/4P3/5PPK/3q4 w - - 4 35",
+      "move": "Ng4+",
+      "arrow": [
+        "f6",
+        "g4"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Perpetual check seals a draw",
+      "body": "With 54.Qe8+, White forces a repetition of checks. The players split the point in an equal queen endgame.",
+      "ply": 107,
+      "fen": "4Q1k1/8/4p1p1/1p5p/2q4P/6P1/5P1K/8 b - - 3 54",
+      "move": "Qe8+",
+      "arrow": [
+        "e7",
+        "e8"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-9/bBXt7hHu/Og0UBI1D"
+}

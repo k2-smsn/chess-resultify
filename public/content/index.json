@@ -1,0 +1,215 @@
+{
+  "updatedAt": "2026-12-09T17:08:43.757Z",
+  "games": [
+    {
+      "id": "Og0UBI1D",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Sarana, Alexey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Martirosyan, Haik M.",
+        "rating": 2695,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "Mutual queen-race complications and traded blunders around move 30 make this drawn tactical battle well worth reading."
+    },
+    {
+      "id": "kzPn8Ipn",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-08",
+      "stage": "Round 8",
+      "white": {
+        "name": "Martirosyan, Haik M.",
+        "rating": 2695,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Karthikeyan, Murali",
+        "rating": 2655,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A sharp battle turned when White blundered with 35.Nf4, allowing Black to dominate the endgame in a must-read contest."
+    },
+    {
+      "id": "Gqylu1zI",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-05",
+      "stage": "Round 5",
+      "white": {
+        "name": "Sarana, Alexey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Esipenko, Andrey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "A fatal endgame blunder decided this interesting duel, making it well worth a look for club players."
+    },
+    {
+      "id": "E1uoUxpN",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-04",
+      "stage": "Round 4",
+      "white": {
+        "name": "Esipenko, Andrey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Karthikeyan, Murali",
+        "rating": 2655,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A completely peaceful draw straight out of opening theory that you can safely skip."
+    },
+    {
+      "id": "sD9adieq",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 7",
+      "white": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "This quiet French Exchange ended in a peaceful draw without serious winning chances, making it an easy game to skip."
+    },
+    {
+      "id": "mnKMvPYn",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 8",
+      "white": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "Skip this uneventful draw where early trades led directly to a completely dead bishop endgame."
+    },
+    {
+      "id": "ACwXN5MX",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 9",
+      "white": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A dramatic championship battle ended in a draw after 32.e5 blundered away a winning advantage, making this a must read contest."
+    },
+    {
+      "id": "nC4lSdLF",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 10",
+      "white": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "Sharp defensive sacrifices secured a fighting draw, making this tense battle well worth reading."
+    },
+    {
+      "id": "JCsNRDzc",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 11",
+      "white": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "Gukesh converted a rook endgame with steady technique, making this game a solid display of endgame play worth studying."
+    },
+    {
+      "id": "AiVxfFne",
+      "eventId": "qfkdt8mn",
+      "eventName": "FIDE World Chess Championship 2026",
+      "date": "2026-11-11",
+      "stage": "Game 12",
+      "white": {
+        "name": "Gukesh D",
+        "rating": 2710,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sindarov, Javokhir",
+        "rating": 2782,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Sindarov seized victory after Gukesh blundered in time trouble, making this tense championship encounter a must read."
+    }
+  ]
+}
