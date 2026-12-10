@@ -32,11 +32,11 @@ export function goodText(): GameText {
     verdict: "A tense title game decided by one blunder in time trouble, worth every minute.",
     keywords: ["one blunder", "time trouble"],
     sections: [
-      { title: "Out of the book", body: "8.Qd5 leaves theory early after 7.Be3 and Black's 7...Bf5." },
+      { title: "Out of the book", body: "8.Qd5 leaves theory early after 7.Be3 and Black's 7...Bf5. The position stays level." },
       { title: "The king walks", body: "27.c3 hands Black the edge; 27.Kc1 was safer. The knight on d5 is long gone." },
-      { title: "Check and back", body: "27...Bf4+ lets White back in, where 27...hxg4 kept the pressure." },
+      { title: "Check and back", body: "27...Bf4+ lets White back in, where 27...hxg4 kept the pressure. Black's edge shrinks to +0.80." },
       { title: "The decisive slip", body: "With the clock low, 32.Qg2 loses; 32.b4 was needed. Then Qe2+ follows." },
-      { title: "Resignation", body: "After 33...Qe2+ White resigns, with 0-0-0 long forgotten as O-O-O was played." },
+      { title: "Resignation", body: "After 33...Qe2+ White resigns. 0-0-0 was long forgotten, as O-O-O was played." },
     ],
   };
 }

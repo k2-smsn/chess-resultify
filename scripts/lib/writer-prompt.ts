@@ -3,7 +3,7 @@
 // the engine's evaluations and the moments. Gemini only turns them into readable text.
 
 import type { Player, Section, Tier } from "../../shared/types.ts";
-import { MAX_KEYWORDS } from "../config.ts";
+import { MAX_KEYWORDS, MAX_SECTION_SENTENCES, MIN_SECTION_SENTENCES } from "../config.ts";
 import { engineAlternatives } from "./engine-best.ts";
 import { moveLabel } from "../../shared/notation.ts";
 import { formatEval } from "./notation.ts";
@@ -14,7 +14,7 @@ export const WRITER_INSTRUCTIONS = `You write short summaries of chess games for
 You get the facts of one game as JSON. Write:
 - "verdict": one sentence of at most 25 words that says what decided the game and why it is or is not worth reading. Match its tone to "worth": Skip, Solid, Interesting or Must read.
 - "keywords": 1 to ${MAX_KEYWORDS} short phrases copied exactly, word for word, from the verdict, that carry its point.
-- "sections": exactly one entry per section in the facts, in the same order. Each has a "title" of at most 6 words and a "body" of 1 to 3 short sentences about that section's move.
+- "sections": exactly one entry per section in the facts, in the same order. Each has a "title" of at most 6 words and a "body" of ${MIN_SECTION_SENTENCES} to ${MAX_SECTION_SENTENCES} sentences that analyse that section's move: what the move does, how the evaluation changes and what that means for each side, and, when "engineBest" is given, what the better move would have kept. Never answer with a single sentence.
 
 Rules:
 - Use only the facts given. Never invent moves, variations, plans, evaluations, clock times or history.

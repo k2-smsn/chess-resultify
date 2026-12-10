@@ -110,6 +110,10 @@ export const GEMINI_RETRY_WAIT_MS = 60_000;
 export const GEMINI_MAX_RETRIES = 3;
 // The verdict names at most this many keywords, which the site colours by tier.
 export const MAX_KEYWORDS = 3;
+// Each section body explains its move in this many sentences, so a reader learns why the move mattered and not
+// only what it was.
+export const MIN_SECTION_SENTENCES = 2;
+export const MAX_SECTION_SENTENCES = 4;
 
 // SECTIONS
 export const MAX_SECTIONS = 10;

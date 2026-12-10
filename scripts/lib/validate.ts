@@ -3,10 +3,11 @@
 // with a number, such as 32.Qg2, must be the move played at that point or the engine's alternative there, and a
 // piece move or capture without a number must be one of those somewhere in the game. A bare square such as d5
 // is read as a square, not a move, because prose names squares all the time. The text must also fill every
-// section, and each keyword must appear in the verdict.
+// section with a body of at least two sentences, and each keyword must appear in the verdict.
 
 import { MAX_KEYWORDS } from "../config.ts";
 import { engineAlternatives } from "./engine-best.ts";
+import { checkSentenceCounts } from "./sentence-count.ts";
 import type { GameSummary, GameText } from "./types.ts";
 
 // A move number with its dots, then a SAN move with an optional check or mate sign. The lookarounds keep it from
@@ -26,6 +27,7 @@ export function findTextProblems(text: GameText, summary: GameSummary): string[]
   const allowed = allowedMoves(summary);
   return [
     ...checkShape(text, summary.game.sections.length),
+    ...checkSentenceCounts(text),
     ...checkKeywords(text),
     ...textParts(text).flatMap((part) => checkMoves(part, allowed)),
   ];
