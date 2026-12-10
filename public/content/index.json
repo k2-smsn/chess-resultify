@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-10T01:06:30.447Z",
+  "updatedAt": "2026-12-10T21:54:48.737Z",
   "games": [
+    {
+      "id": "4cMND9Gf",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-10",
+      "stage": "Final, G1",
+      "white": {
+        "name": "Barp, Alberto",
+        "rating": 2459,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Di Benedetto, Edoardo",
+        "rating": 2482,
+        "title": "IM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A completely balanced Catalan simplifies smoothly into a peaceful endgame, making this uneventful draw an easy skip."
+    },
+    {
+      "id": "V5tq0eUY",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Makhnev, Denis",
+        "rating": 2588,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Esipenko, Andrey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet, uneventful draw decided by simple piece trades and repetition makes this game safe to skip."
+    },
+    {
+      "id": "ZkGJpeQY",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Martirosyan, Haik M.",
+        "rating": 2695,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Ohanyan, Emin",
+        "rating": 2533,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "White seized the initiative in a tense endgame after Black slipped under pressure, making this an interesting battle of maneuvering."
+    },
+    {
+      "id": "aFvMBQyY",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Nogerbek, Kazybek",
+        "rating": 2496,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sarana, Alexey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet, balanced classical battle concluded in a peaceful draw after sixty moves, offering little drama and making it an easy skip."
+    },
+    {
+      "id": "WC2w4MIK",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Ansat, Aldiyar",
+        "rating": 2504,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Karthikeyan, Murali",
+        "rating": 2655,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A thrilling endgame race makes this must-read battle unforgettable as White converted sharp complications to secure victory."
+    },
+    {
+      "id": "yR7pbmER",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Urazayev, Arystanbek",
+        "rating": 2479,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Paravyan, David",
+        "rating": 2590,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A dramatic endgame battle decided by Black's fatal blunder makes this thrilling grandmaster upset an absolute must read."
+    },
+    {
+      "id": "88KQHkyr",
+      "eventId": "8EBq3D5o",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Women",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Altynbek, Aiaru",
+        "rating": 2074,
+        "title": "WFM"
+      },
+      "black": {
+        "name": "Kamarova, Zhanbota",
+        "rating": 2102,
+        "title": "WFM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "White blundered away a winning attack, sparking a thrilling exchange of sacrifices that makes this dramatic draw a must read."
+    },
+    {
+      "id": "8U40DucM",
+      "eventId": "8EBq3D5o",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Women",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Mungunzul, Bat-Erdene",
+        "rating": 2414,
+        "title": "WGM"
+      },
+      "black": {
+        "name": "Zhurova, Anna",
+        "rating": 2285,
+        "title": "WGM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "Skip this uneventful draw, as Black liquidated the center early and the game steered straight into a dead-equal endgame."
+    },
     {
       "id": "khnXeGdu",
       "eventId": "F1ykJlgW",
@@ -275,6 +443,27 @@
       "verdict": "A completely peaceful draw straight out of opening theory that you can safely skip."
     },
     {
+      "id": "q11rlyMm",
+      "eventId": "8EBq3D5o",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Women",
+      "date": "2026-11-30",
+      "stage": "Round 10",
+      "white": {
+        "name": "Mkrtchyan, Mariam",
+        "rating": 2421,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Kurmangaliyeva, Liya",
+        "rating": 2351,
+        "title": "WGM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Wild tactical swings and mutual blunders ended in a thrilling draw, making this chaotic struggle a must-read encounter."
+    },
+    {
       "id": "rArBGWsp",
       "eventId": "F1ykJlgW",
       "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
@@ -420,6 +609,27 @@
       "timeControl": "classical",
       "tier": "gold",
       "verdict": "Sindarov seized victory after Gukesh blundered in time trouble, making this tense championship encounter a must read."
+    },
+    {
+      "id": "AHaTweCE",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-10-28",
+      "stage": "Final, G1",
+      "white": {
+        "name": "Lodici, Lorenzo",
+        "rating": 2549,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Moroni, Luca Jr",
+        "rating": 2556,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet theoretical Ruy Lopez petered out into early trades and an uneventful draw, making this game safe to skip."
     }
   ]
 }

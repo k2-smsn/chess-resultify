@@ -1,0 +1,156 @@
+{
+  "id": "q11rlyMm",
+  "eventId": "8EBq3D5o",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Women",
+  "date": "2026-11-30",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Mkrtchyan, Mariam",
+    "rating": 2421,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Kurmangaliyeva, Liya",
+    "rating": 2351,
+    "title": "WGM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 3,
+  "verdict": "Wild tactical swings and mutual blunders ended in a thrilling draw, making this chaotic struggle a must-read encounter.",
+  "keywords": [
+    {
+      "text": "thrilling draw",
+      "tier": "gold"
+    },
+    {
+      "text": "chaotic struggle",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black develops the knight",
+      "body": "Black departs from opening theory with 7...Nc6, developing a knight toward the center. The evaluation shifts from +0.60 to +0.77, keeping a slight edge for White. White maintains comfortable space across the board.",
+      "ply": 14,
+      "fen": "r1bqk2r/1pp1ppb1/p1np1npp/8/P2PP3/2N1BN2/1PP2PPP/R2QKB1R w KQkq - 1 8",
+      "move": "Nc6",
+      "arrow": [
+        "b8",
+        "c6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White slips with Queen attack",
+      "body": "White plays 28.Qa4, which turns out to be a major blunder. The evaluation drops from +2.96 to +0.90, throwing away a winning advantage. White needed 28.Qc2 to retain complete control.",
+      "ply": 55,
+      "fen": "1r2k2r/2qnpp2/p2p1bnp/N1pP3R/Q3PP2/2PBB1P1/RP6/4K3 b k - 3 28",
+      "move": "Qa4",
+      "arrow": [
+        "d1",
+        "a4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black pushes the c-pawn",
+      "body": "Black lashes out with 32...c4, turning the momentum back toward White. The evaluation rises from +1.36 to +2.29, restoring a clear advantage for White. Black could have put up firmer resistance with 32...Bg7.",
+      "ply": 64,
+      "fen": "5k1r/1q1npp2/p2p1bnp/3P3R/2p1PP2/2PBN1P1/Q2B4/4K3 w - - 0 33",
+      "move": "c4",
+      "arrow": [
+        "c5",
+        "c4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Recapturing with the bishop",
+      "body": "White responds with 33.Bxc4, which proves to be a turning point in the wrong direction. The evaluation decreases from +2.29 to +1.29, letting Black back into the struggle. The stronger capture 33.Qxc4 would have preserved White's commanding edge.",
+      "ply": 65,
+      "fen": "5k1r/1q1npp2/p2p1bnp/3P3R/2B1PP2/2P1N1P1/Q2B4/4K3 b - - 0 33",
+      "move": "Bxc4",
+      "arrow": [
+        "d3",
+        "c4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A miscalculated knight retreat",
+      "body": "White blunders heavily with 38.Ng4, giving up the advantage entirely. The evaluation swings from +2.28 down to -1.04, handing Black the upper hand. White had to play 38.Rxc5 to remain in a winning position.",
+      "ply": 75,
+      "fen": "5k1r/6q1/p2ppbnp/2n4R/2B1PPN1/2P3P1/2QB4/4K3 b - - 3 38",
+      "move": "Ng4",
+      "arrow": [
+        "e3",
+        "g4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White blocks the check incorrectly",
+      "body": "White falters again with 41.Be2, committing another blunder. The evaluation plummets from -0.66 to -2.81, leaving Black with a decisive winning advantage. The defensive resource 41.Qe2 was required to stay competitive.",
+      "ply": 81,
+      "fen": "4k2r/8/p2ppb1B/2n1P2R/4P1q1/2P3P1/2Q1B3/4K3 b - - 2 41",
+      "move": "Be2",
+      "arrow": [
+        "c4",
+        "e2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "King steps away",
+      "body": "White plays 47.Kd1, sacrificing material as the king flees checks. The evaluation stays around -2.06, with Black maintaining a winning lead. White aims to simplify and prolong the fight despite the deficit.",
+      "ply": 93,
+      "fen": "8/5k2/p3pP1R/2n1p1q1/8/2P5/2Q1B3/3K4 b - - 2 47",
+      "move": "Kd1",
+      "arrow": [
+        "d2",
+        "d1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black misses the win",
+      "body": "Black lets the win slip away by blundering with 57...Qe1. The evaluation leaps from -4.28 to -0.40, wiping out Black's decisive advantage. Finding 57...Qe4+ would have sealed a smooth victory.",
+      "ply": 114,
+      "fen": "8/5k2/4p3/3n4/8/2P1p3/1QK1B3/4q3 w - - 2 58",
+      "move": "Qe1",
+      "arrow": [
+        "h1",
+        "e1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black sacrifices a pawn",
+      "body": "Black offers a pawn sacrifice with 62...e5 to steer the game toward safety. The evaluation remains balanced at -0.01, indicating an equal position. The tactical liquidation eliminates any remaining winning hopes for either side.",
+      "ply": 124,
+      "fen": "8/8/5k2/4p3/2P4q/4K3/1Q2n3/8 w - - 0 63",
+      "move": "e5",
+      "arrow": [
+        "e6",
+        "e5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Peaceful finish by perpetual check",
+      "body": "Black plays 63...Qd4+ to deliver check and close out the contest. The evaluation reaches +0.00, cementing a completely drawn outcome. Neither player has any path to victory, and a draw is reached.",
+      "ply": 126,
+      "fen": "8/8/5k2/4p3/2Pq4/4K3/4Q3/8 w - - 1 64",
+      "move": "Qd4+",
+      "arrow": [
+        "h4",
+        "d4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-women/round-10/aHAiw0PM/q11rlyMm"
+}

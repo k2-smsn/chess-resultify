@@ -1,0 +1,64 @@
+{
+  "id": "AHaTweCE",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-10-28",
+  "round": "Finale Round 1",
+  "stage": "Final, G1",
+  "white": {
+    "name": "Lodici, Lorenzo",
+    "rating": 2549,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Moroni, Luca Jr",
+    "rating": 2556,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A quiet theoretical Ruy Lopez petered out into early trades and an uneventful draw, making this game safe to skip.",
+  "keywords": [
+    {
+      "text": "quiet theoretical Ruy Lopez",
+      "tier": "grey"
+    },
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "safe to skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White Steps Out of Theory",
+      "body": "White departs from established opening lines with 19.Qc1, targeting the kingside. The evaluation shifts slightly from +0.85 to +0.72 pawns, allowing White to maintain a modest edge while Black remains securely placed.",
+      "ply": 37,
+      "fen": "r3r1k1/1b1n1pb1/pqpp1npp/1p2p3/P2PP3/2PB1NNP/1P1B1PP1/R1Q1R1K1 b - - 3 19",
+      "move": "Qc1",
+      "arrow": [
+        "d1",
+        "c1"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Liquidating to a Peaceful Finish",
+      "body": "Black recaptures on the open file with 33...Qxb8, completing the liquidation of the major pieces. The position is dead equal, moving only from +0.07 to +0.10 pawns. With no imbalances remaining for either side, the contest concludes in a quiet draw.",
+      "ply": 66,
+      "fen": "1q4k1/3n1pb1/2b2npp/2p1p3/2P1P3/3B1NNP/2QB1PP1/6K1 w - - 0 34",
+      "move": "Qxb8",
+      "arrow": [
+        "c7",
+        "b8"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/finale-round-1/KcceS7dO/AHaTweCE"
+}

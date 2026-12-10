@@ -4,6 +4,111 @@
   "url": "https://lichess.org/broadcast/-/RK4Hpyz4",
   "games": [
     {
+      "id": "V5tq0eUY",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Makhnev, Denis",
+        "rating": 2588,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Esipenko, Andrey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet, uneventful draw decided by simple piece trades and repetition makes this game safe to skip."
+    },
+    {
+      "id": "ZkGJpeQY",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Martirosyan, Haik M.",
+        "rating": 2695,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Ohanyan, Emin",
+        "rating": 2533,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "White seized the initiative in a tense endgame after Black slipped under pressure, making this an interesting battle of maneuvering."
+    },
+    {
+      "id": "aFvMBQyY",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Nogerbek, Kazybek",
+        "rating": 2496,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Sarana, Alexey",
+        "rating": 2684,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet, balanced classical battle concluded in a peaceful draw after sixty moves, offering little drama and making it an easy skip."
+    },
+    {
+      "id": "WC2w4MIK",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Ansat, Aldiyar",
+        "rating": 2504,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Karthikeyan, Murali",
+        "rating": 2655,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A thrilling endgame race makes this must-read battle unforgettable as White converted sharp complications to secure victory."
+    },
+    {
+      "id": "yR7pbmER",
+      "eventId": "RK4Hpyz4",
+      "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+      "date": "2026-12-10",
+      "stage": "Round 10",
+      "white": {
+        "name": "Urazayev, Arystanbek",
+        "rating": 2479,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Paravyan, David",
+        "rating": 2590,
+        "title": "GM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A dramatic endgame battle decided by Black's fatal blunder makes this thrilling grandmaster upset an absolute must read."
+    },
+    {
       "id": "Og0UBI1D",
       "eventId": "RK4Hpyz4",
       "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",

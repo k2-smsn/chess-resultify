@@ -1,0 +1,60 @@
+{
+  "id": "8U40DucM",
+  "eventId": "8EBq3D5o",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Women",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Mungunzul, Bat-Erdene",
+    "rating": 2414,
+    "title": "WGM"
+  },
+  "black": {
+    "name": "Zhurova, Anna",
+    "rating": 2285,
+    "title": "WGM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "Skip this uneventful draw, as Black liquidated the center early and the game steered straight into a dead-equal endgame.",
+  "keywords": [
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "dead-equal endgame",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black Breaks in the Center",
+      "body": "Black plays 16...d5, marking the first move out of theory and striking directly at White's central pawns. The evaluation shifts slightly from +0.10 to +0.00, maintaining full balance as trades begin. Neither side gains an advantage as the central tension dissolves into an equal game.",
+      "ply": 32,
+      "fen": "r1b1r1k1/ppn2p1p/2p2qp1/3p4/2PNP3/5P2/PP1QB1PP/R3R1K1 w - - 0 17",
+      "move": "d5",
+      "arrow": [
+        "d6",
+        "d5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "A Quiet King Advance",
+      "body": "White advances with 31.Ke4 to centralize the king in a simplified minor-piece endgame. The evaluation stays completely neutral at +0.00, leaving no paths to make progress for either player. With the position fully equal and symmetrical, the game draws to a peaceful close.",
+      "ply": 61,
+      "fen": "8/pp1nk2p/5pp1/8/2B1K3/1P3P2/1P4PP/8 b - - 1 31",
+      "move": "Ke4",
+      "arrow": [
+        "e3",
+        "e4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-women/round-10/aHAiw0PM/8U40DucM"
+}

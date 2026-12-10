@@ -1,0 +1,132 @@
+{
+  "id": "yR7pbmER",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Urazayev, Arystanbek",
+    "rating": 2479,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Paravyan, David",
+    "rating": 2590,
+    "title": "GM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "A dramatic endgame battle decided by Black's fatal blunder makes this thrilling grandmaster upset an absolute must read.",
+  "keywords": [
+    {
+      "text": "fatal blunder",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Stepping Out of Theory",
+      "body": "White departs from established book lines with 11.Re2 to reinforce the second rank. The position remains balanced, with the evaluation shifting slightly from +0.33 to +0.19.",
+      "ply": 21,
+      "fen": "r1b2rk1/1p2ppbp/pqn3p1/2ppP3/3Pn3/2PBBN2/PP2RPPP/RN1Q2K1 b - - 4 11",
+      "move": "Re2",
+      "arrow": [
+        "e1",
+        "e2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Trading Knights in Time Trouble",
+      "body": "Facing time trouble with 8:48 left on the clock, Black initiates 28...Bxe4 to trade pieces. The capture leaves White with a stable advantage of around one pawn at +1.09.",
+      "ply": 56,
+      "fen": "6k1/2r1ppb1/6pp/q3P3/1prPbB2/5Q1P/1P1R1PP1/4R1K1 w - - 0 29",
+      "move": "Bxe4",
+      "arrow": [
+        "f5",
+        "e4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Stepping Out of Check",
+      "body": "White plays 32.Kh2, the only move to safely escape the rook check on c1. This keeps the king secure and maintains White's edge at +1.06.",
+      "ply": 63,
+      "fen": "6k1/5pb1/4p1pp/q3P3/1p1PQB2/1P5P/3R1PPK/2r5 b - - 1 32",
+      "move": "Kh2",
+      "arrow": [
+        "g1",
+        "h2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Cautious Pawn Move in Time Trouble",
+      "body": "With 8:16 remaining, White plays 37.f3 in time trouble, trimming the advantage from +0.77 to +0.45. The active push 37.f4 would have preserved more pressure.",
+      "ply": 73,
+      "fen": "q4bk1/5p2/4p2p/4P1p1/1p1P4/1P2BPKP/2Q3P1/8 b - - 0 37",
+      "move": "f3",
+      "arrow": [
+        "f2",
+        "f3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Blunder Handing White the Win",
+      "body": "Black blunders with 40...hxg5, turning an even position into a winning advantage of +1.73 for White. Finding 40...Qe1+ would have maintained a completely balanced game.",
+      "ply": 80,
+      "fen": "5k2/2Q1bp2/4p3/4P1p1/1p1P4/1P2BPK1/6P1/q7 w - - 0 41",
+      "move": "hxg5",
+      "arrow": [
+        "h6",
+        "g5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Only Move Against Check",
+      "body": "Black responds to the check on c8 with the only move 41...Kg7. White retains a decisive advantage with an evaluation of +2.46.",
+      "ply": 82,
+      "fen": "2Q5/4bpk1/4p3/4P1p1/1p1P4/1P2BPK1/6P1/q7 w - - 2 42",
+      "move": "Kg7",
+      "arrow": [
+        "f8",
+        "g7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Premature Queen Trade",
+      "body": "White plays 43.Qxc3, a turning point that reduces the winning margin from +2.73 to +1.18. Opting for 43.Bxg5 would have kept a decisive hold on the game.",
+      "ply": 85,
+      "fen": "8/4bpk1/4p3/4P1p1/1p1P4/1PQ1BPK1/6P1/8 b - - 0 43",
+      "move": "Qxc3",
+      "arrow": [
+        "c1",
+        "c3"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Sealing the Endgame Win",
+      "body": "White plays 50.Be3 to control the diagonal and target Black's weak pawn. With an evaluation of +5.48, White is completely winning and Black has no defense left.",
+      "ply": 99,
+      "fen": "8/8/4p1k1/4P1p1/1b4P1/1PpKBP2/8/8 b - - 2 50",
+      "move": "Be3",
+      "arrow": [
+        "c1",
+        "e3"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-10/7qZbjjw3/yR7pbmER"
+}

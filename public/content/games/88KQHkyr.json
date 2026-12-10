@@ -1,0 +1,124 @@
+{
+  "id": "88KQHkyr",
+  "eventId": "8EBq3D5o",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Women",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Altynbek, Aiaru",
+    "rating": 2074,
+    "title": "WFM"
+  },
+  "black": {
+    "name": "Kamarova, Zhanbota",
+    "rating": 2102,
+    "title": "WFM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "White blundered away a winning attack, sparking a thrilling exchange of sacrifices that makes this dramatic draw a must read.",
+  "keywords": [
+    {
+      "text": "blundered away",
+      "tier": "gold"
+    },
+    {
+      "text": "thrilling exchange of sacrifices",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White Expands on the Queenside",
+      "body": "With 18.b4, White pushes on the queenside to kick Black's bishop and gain space. The evaluation shifts slightly from +0.00 to -0.33, leaving the position roughly balanced. Both players maintain equal chances as the game leaves theoretical territory.",
+      "ply": 35,
+      "fen": "r4rk1/pp1b1p1p/4p1q1/b1P1n1p1/1P1Np3/P3B1P1/2Q1BP1P/R4RK1 b - - 0 18",
+      "move": "b4",
+      "arrow": [
+        "b2",
+        "b4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Blunders the Winning Advantage",
+      "body": "White plays 28.Bd5, attacking Black's center pawn, but it is a major blunder. The evaluation collapses from a winning +3.14 down to +0.00, completely wiping out White's advantage. Playing 28.Qc5 instead would have kept a decisive advantage for White.",
+      "ply": 55,
+      "fen": "2r2rk1/p1PR1p1p/6q1/1p1Bb3/1P2ppp1/P5P1/2Q2P1P/5RK1 b - - 1 28",
+      "move": "Bd5",
+      "arrow": [
+        "b3",
+        "d5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Sacrifices on f7",
+      "body": "White plays 30.Bxf7+, sacrificing the bishop with check to break into Black's king position. The evaluation dips slightly from +1.01 to +0.86, keeping White in a slightly better position. Black must now deal with the immediate threat against the king.",
+      "ply": 59,
+      "fen": "2r2rk1/p1PR1B1p/1q6/1pQ1b3/1P3pp1/P3p1P1/5P1P/5RK1 b - - 0 30",
+      "move": "Bxf7+",
+      "arrow": [
+        "d5",
+        "f7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black's King Steps Up",
+      "body": "Black plays 32...Kg7, an only move that sacrifices the rook on c8 to escape the check. The evaluation changes slightly from +0.87 to +0.78, maintaining White's slight edge. Black manages to avoid worse trouble while White remains a bit better.",
+      "ply": 64,
+      "fen": "2rR4/p1P2rkp/5q2/1p1Qb3/1P3pp1/P3p1P1/5P1P/5RK1 w - - 4 33",
+      "move": "Kg7",
+      "arrow": [
+        "g8",
+        "g7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Pins the Rook",
+      "body": "Black plays 35...Bb6, which is the only move to pin White's rook on f2. The evaluation stays dead level at +0.00. Both sides remain fully locked in an equal fight.",
+      "ply": 70,
+      "fen": "2R5/p4rkp/1b3q2/1p1Q4/1P3Pp1/P7/5R1P/6K1 w - - 1 36",
+      "move": "Bb6",
+      "arrow": [
+        "c7",
+        "b6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Sacrifices the Exchange",
+      "body": "White responds with 36.Rc5, an only move that sacrifices the rook to block the pin against f2. The evaluation remains completely equal at +0.00. This defensive sacrifice prevents Black from taking over the game.",
+      "ply": 71,
+      "fen": "8/p4rkp/1b3q2/1pRQ4/1P3Pp1/P7/5R1P/6K1 b - - 2 36",
+      "move": "Rc5",
+      "arrow": [
+        "c8",
+        "c5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "A Hard-Fought Draw",
+      "body": "White recaptures the bishop with 37.bxc5, keeping the position completely equal at +0.00. With neither side able to make progress, the game concluded in a draw. Both players shared the point after a tense tactical battle.",
+      "ply": 73,
+      "fen": "8/p4rkp/5q2/1pPQ4/5Pp1/P7/5R1P/6K1 b - - 0 37",
+      "move": "bxc5",
+      "arrow": [
+        "b4",
+        "c5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-women/round-10/aHAiw0PM/88KQHkyr"
+}

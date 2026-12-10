@@ -1,0 +1,60 @@
+{
+  "id": "aFvMBQyY",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Nogerbek, Kazybek",
+    "rating": 2496,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Sarana, Alexey",
+    "rating": 2684,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A quiet, balanced classical battle concluded in a peaceful draw after sixty moves, offering little drama and making it an easy skip.",
+  "keywords": [
+    {
+      "text": "peaceful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "easy skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "15.Nf3 Leaves Book",
+      "body": "White retreats the knight with 15.Nf3 to steer the game away from known theory. The position remains slightly better for White, with the engine evaluation nudging from +0.60 to +0.68. This quiet retreat preserves White's slight initiative while keeping the position solid.",
+      "ply": 29,
+      "fen": "r1b1k2r/ppq2pn1/2pbp2p/3p2p1/2PP4/2NBPN1P/PP3PP1/R2QK2R b KQkq - 4 15",
+      "move": "Nf3",
+      "arrow": [
+        "e5",
+        "f3"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "60...Rg3 Repeats Moves",
+      "body": "Black plays 60...Rg3 to complete the repetition in the rook endgame. The evaluation stays completely balanced at +0.00, offering neither side any way to break through. With no winning chances left, the players accepted a draw.",
+      "ply": 120,
+      "fen": "8/1p6/p1p5/2Pp4/3P1k2/P5r1/1PK4R/8 w - - 9 61",
+      "move": "Rg3",
+      "arrow": [
+        "e3",
+        "g3"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-10/7qZbjjw3/aFvMBQyY"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "WC2w4MIK",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Ansat, Aldiyar",
+    "rating": 2504,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Karthikeyan, Murali",
+    "rating": 2655,
+    "title": "GM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 3,
+  "verdict": "A thrilling endgame race makes this must-read battle unforgettable as White converted sharp complications to secure victory.",
+  "keywords": [
+    {
+      "text": "thrilling endgame race",
+      "tier": "gold"
+    },
+    {
+      "text": "must-read battle",
+      "tier": "gold"
+    },
+    {
+      "text": "sharp complications",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black Leaves Opening Theory",
+      "body": "Black strikes in the center with 13...e5, marking the first move outside known theory. The evaluation shifts from +0.48 to +0.75, giving White a slight edge. White preserves a comfortable initiative out of the opening.",
+      "ply": 26,
+      "fen": "rq2kb1r/3b1ppp/p1np1n2/4p3/1p1NPP2/3BB1Q1/PPP1N1PP/R3K2R w KQkq - 0 14",
+      "move": "e5",
+      "arrow": [
+        "e6",
+        "e5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Rook Attack in Time Trouble",
+      "body": "Short on time with 7:05 remaining, Black invades along the second rank with 41...Rh2. The evaluation alters marginally from +1.62 to +1.37, leaving White with a clear advantage. Black could have instead put up firmer resistance with 41...Nf8.",
+      "ply": 82,
+      "fen": "8/5pkn/6p1/1p2p2p/rN2P2P/1R3P2/PPP4r/1K4R1 w - - 1 42",
+      "move": "Rh2",
+      "arrow": [
+        "d2",
+        "h2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Slips with Rook Shift",
+      "body": "Black attacks the f3-pawn with 43...Rf4, but this turning point hands White a winning advantage. The evaluation climbs from +1.29 to +2.32 in White's favor. Black needed 43...Ng5 to keep the game within reach.",
+      "ply": 86,
+      "fen": "8/5pkn/2N3p1/1R2p2p/r3Pr2/5P2/PPP5/1K4R1 w - - 1 44",
+      "move": "Rf4",
+      "arrow": [
+        "h4",
+        "f4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Time Pressure on Move Forty-Five",
+      "body": "Low on the clock with 7:37 left, White opts for 45.Rb7 to pressure Black's seventh rank. The evaluation dips from +2.64 to +1.79, reducing White's edge. The quieter 45.b3 would have sustained White's winning margin.",
+      "ply": 89,
+      "fen": "8/1R3pkn/6p1/4N3/r3Pr1p/5P2/PPP5/1K4R1 b - - 1 45",
+      "move": "Rb7",
+      "arrow": [
+        "b5",
+        "b7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Relinquishes Ground",
+      "body": "White pushes 46.b4, a turning point that lets Black back into the fight. The evaluation falls from +1.86 to +1.14 as White's advantage slips toward equality. White should have kept active rook pressure with 46.Rb5.",
+      "ply": 91,
+      "fen": "8/1R3pkn/r5p1/4N3/1P2Pr1p/5P2/P1P5/1K4R1 b - - 0 46",
+      "move": "b4",
+      "arrow": [
+        "b2",
+        "b4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Walking into the Attack Safely",
+      "body": "White steps forward with 52.Kc3, which is the only move to maintain the winning edge. The evaluation remains steady at +2.94 for White. White attacks the black rook while avoiding harmful tactics.",
+      "ply": 103,
+      "fen": "8/5pk1/r5p1/3RN3/1r6/2K4R/P1Pn4/8 b - - 1 52",
+      "move": "Kc3",
+      "arrow": [
+        "b2",
+        "c3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Desperate Piece Sacrifice",
+      "body": "Black offers a knight sacrifice with 52...Rf4, seeking counterplay against White's king. The evaluation stays decisive at +3.04 in White's favor. White remains firmly on course to win the game.",
+      "ply": 104,
+      "fen": "8/5pk1/r5p1/3RN3/5r2/2K4R/P1Pn4/8 w - - 2 53",
+      "move": "Rf4",
+      "arrow": [
+        "b4",
+        "f4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Precise Rook Defense",
+      "body": "White finds 55.Rc5, an only move that shuts down Black's threats. The evaluation holds at +3.04, keeping White in full control. White safely consolidates the extra piece.",
+      "ply": 109,
+      "fen": "8/5pk1/6p1/2R1N3/8/3K3R/r1P2r2/8 b - - 1 55",
+      "move": "Rc5",
+      "arrow": [
+        "d5",
+        "c5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Decisive Deflection Ends the Game",
+      "body": "White delivers 68.Rh8+, a deflection tactic that secures the promotion of the passed c-pawn. The evaluation reaches +96.05, representing an overwhelmingly won position. Black has no defense against the incoming queen.",
+      "ply": 135,
+      "fen": "7R/2P4k/2N1K3/5p2/8/8/6p1/3r4 b - - 1 68",
+      "move": "Rh8+",
+      "arrow": [
+        "c8",
+        "h8"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-10/7qZbjjw3/WC2w4MIK"
+}

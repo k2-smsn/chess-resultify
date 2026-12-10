@@ -1,0 +1,108 @@
+{
+  "id": "ZkGJpeQY",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Martirosyan, Haik M.",
+    "rating": 2695,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Ohanyan, Emin",
+    "rating": 2533,
+    "title": "GM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "green",
+  "readMinutes": 2,
+  "verdict": "White seized the initiative in a tense endgame after Black slipped under pressure, making this an interesting battle of maneuvering.",
+  "keywords": [
+    {
+      "text": "tense endgame",
+      "tier": "green"
+    },
+    {
+      "text": "interesting battle",
+      "tier": "green"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White Leaves Book with 12.Nb3",
+      "body": "With 12.Nb3, White is the first to step away from established theory. The move drops White's slight edge of +0.56 down to -0.03, leveling the position completely. Both sides now share balanced chances in an open French structure.",
+      "ply": 23,
+      "fen": "r2qk2r/p2b2pp/2pbpn2/3p4/3P4/1N6/PP2BPPP/R1BQ1RK1 b kq - 3 12",
+      "move": "Nb3",
+      "arrow": [
+        "d2",
+        "b3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Retreats the Bishop",
+      "body": "Facing time trouble with 6:38 on the clock, Black plays 37...Bb8. The evaluation shifts from +0.65 to +1.07, giving White a solid one-pawn advantage. Black should have preferred 37...Re8, which would have kept White's advantage to a minimum.",
+      "ply": 74,
+      "fen": "Qb6/p3r3/6pk/2p1q2p/P1Bp3P/1P4P1/5P2/3R2K1 w - - 1 38",
+      "move": "Bb8",
+      "arrow": [
+        "d6",
+        "b8"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Queen Incursion Backfires",
+      "body": "Black ventures forward with 39...Qg4, marking a key turning point. The evaluation climbs from +1.07 to +1.95, firmly tipping the game in White's favor. Black could have retained closer parity with 39...Re6.",
+      "ply": 78,
+      "fen": "1b6/p3r3/2Q3pk/2p4p/P2p2qP/1P1B2P1/5P2/3R2K1 w - - 5 40",
+      "move": "Qg4",
+      "arrow": [
+        "f5",
+        "g4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Hesitates in Time Trouble",
+      "body": "White plays 42.Be4 with 4:43 remaining on the clock as time trouble plays a role. This turning point sees White's advantage slip from +2.08 to +1.29, keeping White ahead but giving Black breathing room. Pushing ahead with 42.a5 would have maintained a commanding two-pawn edge.",
+      "ply": 83,
+      "fen": "8/p4r2/2Q3pk/2p1b2p/P2pB1qP/1P4P1/3R1PK1/8 b - - 10 42",
+      "move": "Be4",
+      "arrow": [
+        "d3",
+        "e4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Surrenders the Defense",
+      "body": "Black misplaces the rook with 50...Rf8, handing over control in another turning point. The evaluation jumps from +0.92 to +2.72, leaving White clearly winning. Sticking to 50...Rd6 would have kept White's lead under a single pawn and preserved defensive hopes.",
+      "ply": 100,
+      "fen": "5r2/p5k1/5bp1/2p1q2p/P2p3P/1P1B1RP1/5PK1/2Q5 w - - 27 51",
+      "move": "Rf8",
+      "arrow": [
+        "d8",
+        "f8"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Black Allows Mate in One",
+      "body": "Already down decisively at +5.74, Black concludes the struggle with 59...Qe6. The move allows mate in one, as White now holds a forced #1. The game ends immediately with a win for White.",
+      "ply": 118,
+      "fen": "8/p7/4q2k/b1p4p/P2p3P/1P1B1QP1/5PK1/8 w - - 13 60",
+      "move": "Qe6",
+      "arrow": [
+        "g6",
+        "e6"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-10/7qZbjjw3/ZkGJpeQY"
+}

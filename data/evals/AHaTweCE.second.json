@@ -1,0 +1,12 @@
+{
+  "depth": 18,
+  "evals": {
+    "38": {"cp":98,"mate":null,"best":"h6h5"},
+    "42": {"cp":82,"mate":null,"best":"h6h5"},
+    "51": {"cp":87,"mate":null,"best":"c2c1"},
+    "54": {"cp":47,"mate":null,"best":"c7d6"},
+    "55": {"cp":0,"mate":null,"best":"a4a1"},
+    "58": {"cp":-17,"mate":null,"best":"c7d6"},
+    "61": {"cp":-14,"mate":null,"best":"b3a3"}
+  }
+}

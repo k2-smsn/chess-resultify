@@ -1,0 +1,16 @@
+{
+  "depth": 18,
+  "evals": {
+    "32": {"cp":16,"mate":null,"best":"c6c5"},
+    "36": {"cp":0,"mate":null,"best":"c7d5"},
+    "37": {"cp":-32,"mate":null,"best":"e2c4"},
+    "40": {"cp":-14,"mate":null,"best":"d5f4"},
+    "43": {"cp":-24,"mate":null,"best":"d2a5"},
+    "48": {"cp":0,"mate":null,"best":"d5f6"},
+    "51": {"cp":-9,"mate":null,"best":"e1a1"},
+    "55": {"cp":0,"mate":null,"best":"f1c4"},
+    "56": {"cp":2,"mate":null,"best":"d7e5"},
+    "58": {"cp":9,"mate":null,"best":"f7f6"},
+    "59": {"cp":0,"mate":null,"best":"e3d4"}
+  }
+}

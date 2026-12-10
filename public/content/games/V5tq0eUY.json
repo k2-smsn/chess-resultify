@@ -1,0 +1,60 @@
+{
+  "id": "V5tq0eUY",
+  "eventId": "RK4Hpyz4",
+  "eventName": "Kazakhstan Chess Cup 2026 — Finals | Open",
+  "date": "2026-12-10",
+  "round": "Round 10",
+  "stage": "Round 10",
+  "white": {
+    "name": "Makhnev, Denis",
+    "rating": 2588,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Esipenko, Andrey",
+    "rating": 2684,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A quiet, uneventful draw decided by simple piece trades and repetition makes this game safe to skip.",
+  "keywords": [
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "safe to skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White leaves theory with 7.h3",
+      "body": "White steps away from established book lines with 7.h3. The move shifts the evaluation from +0.10 to a completely level +0.00. Both players remain on equal footing as the position stays balanced.",
+      "ply": 13,
+      "fen": "r1bq1rk1/pppn1ppp/4pn2/3p4/1bPP4/2N1PN1P/PP1B1PP1/R2QKB1R b KQ - 0 7",
+      "move": "h3",
+      "arrow": [
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "A peaceful repetition concludes the game",
+      "body": "Black plays 30...Be4 to repeat the position once more. The evaluation sits at an equal -0.19, securing an immediate draw. Neither side found any reason to deviate from the peaceful threefold repetition.",
+      "ply": 60,
+      "fen": "1r1r2k1/p1q2pp1/4p2p/2p5/4b3/Q1P1P2P/P4PP1/2RR1BK1 w - - 10 31",
+      "move": "Be4",
+      "arrow": [
+        "c6",
+        "e4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/kazakhstan-chess-cup-2026-finals-open/round-10/7qZbjjw3/V5tq0eUY"
+}

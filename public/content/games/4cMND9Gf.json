@@ -1,0 +1,64 @@
+{
+  "id": "4cMND9Gf",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-10",
+  "round": "Finale Round 1",
+  "stage": "Final, G1",
+  "white": {
+    "name": "Barp, Alberto",
+    "rating": 2459,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Di Benedetto, Edoardo",
+    "rating": 2482,
+    "title": "IM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A completely balanced Catalan simplifies smoothly into a peaceful endgame, making this uneventful draw an easy skip.",
+  "keywords": [
+    {
+      "text": "peaceful endgame",
+      "tier": "grey"
+    },
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "easy skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Leaving Catalan Theory",
+      "body": "White recaptures the bishop with 21.Kxg2, stepping away from book preparation. The evaluation nudges from +0.25 to +0.21 pawns, keeping the position essentially balanced. Both players maintain level prospects as pieces continue to leave the board.",
+      "ply": 41,
+      "fen": "2rn2k1/p4ppp/1p2pn2/2P5/8/1N4P1/PB2PPKP/2R5 b - - 0 21",
+      "move": "Kxg2",
+      "arrow": [
+        "g1",
+        "g2"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Peaceful Finish in the Endgame",
+      "body": "White brings the king forward with 31.Kb3 to safeguard the queenside. The evaluation drops from +0.04 to +0.00, signalling dead equality with minimal winning chances for either side. The players agreed to a draw at this point.",
+      "ply": 61,
+      "fen": "8/p5pp/1n2pp2/B1k5/8/1K4P1/P3PP1P/8 b - - 2 31",
+      "move": "Kb3",
+      "arrow": [
+        "c2",
+        "b3"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/finale-round-1/KcceS7dO/4cMND9Gf"
+}
