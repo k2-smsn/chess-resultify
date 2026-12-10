@@ -1,0 +1,156 @@
+{
+  "id": "apdUz92U",
+  "eventId": "F1ykJlgW",
+  "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+  "date": "2026-12-09",
+  "round": "Round 9",
+  "stage": "Round 9",
+  "white": {
+    "name": "Petti, Luca Giovanni",
+    "rating": 2387,
+    "title": "FM"
+  },
+  "black": {
+    "name": "Ocampos, Ian",
+    "rating": 2305,
+    "title": "FM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 3,
+  "verdict": "Mutual endgame blunders and a missed mate in six decided this wild draw, making it a must read roller coaster.",
+  "keywords": [
+    {
+      "text": "Mutual endgame blunders",
+      "tier": "gold"
+    },
+    {
+      "text": "missed mate in six",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black leaves theory early",
+      "body": "Black steps out of book with 7...Be7, developing the bishop and preparing to castle. The evaluation moves slightly from +0.53 to +0.48, keeping White with a slight pull. The position remains balanced as both players continue natural development.",
+      "ply": 14,
+      "fen": "rn1qk2r/pp1bbppp/3p1n2/4p3/4P3/1NN5/PPP1BPPP/R1BQK2R w KQkq - 2 8",
+      "move": "Be7",
+      "arrow": [
+        "f8",
+        "e7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "The only move for White",
+      "body": "Facing check on the b-file, White finds 39.Kc3, stepping up toward the center. This was the only move to hold the position intact. The evaluation shifts from -0.27 to -0.21, keeping the game completely equal.",
+      "ply": 77,
+      "fen": "1r4k1/4Rp1p/2r3pP/4p3/2B5/2K1bP2/1P4P1/7R b - - 4 39",
+      "move": "Kc3",
+      "arrow": [
+        "b3",
+        "c3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black checks in time trouble",
+      "body": "Low on the clock with 8:21 remaining, Black delivers check with 39...Bd2+. This slight inaccuracy nudges the evaluation from -0.21 to +0.11, giving White a slight edge. The alternative 39...Bd4+ would have preserved equality for Black.",
+      "ply": 78,
+      "fen": "1r4k1/4Rp1p/2r3pP/4p3/2B5/2K2P2/1P1b2P1/7R w - - 5 40",
+      "move": "Bd2+",
+      "arrow": [
+        "e3",
+        "d2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Pawn push surrenders the balance",
+      "body": "Black advances with 49...g5, which proves to be a major turning point. The evaluation jumps from +0.16 to +1.75, granting White a clear advantage. Black needed 49...f5 to hold the draw.",
+      "ply": 98,
+      "fen": "7R/4r2p/4kp1P/6p1/1r4P1/4KP2/1PR5/8 w - - 0 50",
+      "move": "g5",
+      "arrow": [
+        "g6",
+        "g5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White returns the favor",
+      "body": "White responds with 50.Kf2, walking the king up but letting the advantage slip. This turning point drops the evaluation from +1.75 down to +0.12, restoring equality. The energetic 50.Rf8 would have maintained White's winning chances.",
+      "ply": 99,
+      "fen": "7R/4r2p/4kp1P/6p1/1r4P1/5P2/1PR2K2/8 b - - 1 50",
+      "move": "Kf2",
+      "arrow": [
+        "e3",
+        "f2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black blunders the rook back",
+      "body": "Black stumbles immediately with 50...Rf7, which constitutes a serious blunder. The evaluation swings from +0.12 to +1.92, handing White a commanding position. Playing 50...f5 was necessary to keep the balance.",
+      "ply": 100,
+      "fen": "7R/5r1p/4kp1P/6p1/1r4P1/5P2/1PR2K2/8 w - - 2 51",
+      "move": "Rf7",
+      "arrow": [
+        "e7",
+        "f7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White lets the win go",
+      "body": "White chooses 60.Re8, an inaccuracy that squanders most of the winning advantage. The evaluation plummets from +2.85 to +0.50, reducing White's edge back to manageable levels. The engine preferred 60.Ra5 to retain winning pressure.",
+      "ply": 119,
+      "fen": "4R3/2k2r1p/1r3p1P/5Rp1/6P1/5PK1/1P6/8 b - - 21 60",
+      "move": "Re8",
+      "arrow": [
+        "e2",
+        "e8"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A fatal blunder allows mate",
+      "body": "Instead of taking the rook, Black plays 67...Rb3, which is a catastrophic blunder. The evaluation changes from +0.00 to #6, handing White a forced mate in six moves. Black had to play 67...Rxb7 to keep the game dead level.",
+      "ply": 134,
+      "fen": "8/1R6/5pkP/6p1/6P1/1r3PK1/3R4/8 w - - 1 68",
+      "move": "Rb3",
+      "arrow": [
+        "b2",
+        "b3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White misses mate in six",
+      "body": "White fails to spot the forced win and plays 68.Rb4 instead. This massive blunder throws away the mate in six and drops the evaluation back to +0.00. Finding 68.Rxb3 would have clinched immediate victory.",
+      "ply": 135,
+      "fen": "8/8/5pkP/6p1/1R4P1/1r3PK1/3R4/8 b - - 2 68",
+      "move": "Rb4",
+      "arrow": [
+        "b7",
+        "b4"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "The game reaches a draw",
+      "body": "White plays 71.Re2, finalizing the peaceful outcome after a turbulent ending. The evaluation remains +0.00, confirming that neither side has any winning chances left. The players agreed to a draw shortly thereafter.",
+      "ply": 141,
+      "fen": "8/1r5k/5p1P/6p1/6P1/5PK1/4R3/8 b - - 5 71",
+      "move": "Re2",
+      "arrow": [
+        "f2",
+        "e2"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/101-final-campeonato-argentino-superior-argentine-championship/round-9/WqxOEC5W/apdUz92U"
+}

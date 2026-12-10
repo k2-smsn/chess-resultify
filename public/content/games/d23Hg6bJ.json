@@ -1,0 +1,84 @@
+{
+  "id": "d23Hg6bJ",
+  "eventId": "F1ykJlgW",
+  "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+  "date": "2026-12-09",
+  "round": "Round 9",
+  "stage": "Round 9",
+  "white": {
+    "name": "Perez, Maximiliano",
+    "rating": 2359,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Perez Ponsa, Federico",
+    "rating": 2546,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "blue",
+  "readMinutes": 1,
+  "verdict": "A solid endgame conversion by Black decided the struggle after White slipped in the rook ending, offering a clean, instructive model.",
+  "keywords": [
+    {
+      "text": "solid endgame conversion",
+      "tier": "blue"
+    },
+    {
+      "text": "clean, instructive model",
+      "tier": "blue"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Rerouting the Knight with 10...Nf8",
+      "body": "Black steps away from theory with 10...Nf8, rerouting the knight toward the kingside. The evaluation nudges from +0.30 to +0.40, maintaining a nominal pull for White while the position remains balanced. Both players continue standard maneuvering typical of this Sicilian structure.",
+      "ply": 20,
+      "fen": "r2qkn1r/1p2bppp/p2pbn2/4p3/P3P3/1NN5/1PP1BPPP/R1BQR1K1 w kq - 3 11",
+      "move": "Nf8",
+      "arrow": [
+        "d7",
+        "f8"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Rook Trade in Time Trouble",
+      "body": "Under time pressure with 8:02 left on the clock, White opts to simplify by playing 33.Rxe8+. The evaluation moves from -1.13 to -1.17, confirming Black's clear advantage of more than a pawn. The exchange brings Black closer to a favorable minor-piece and rook endgame.",
+      "ply": 65,
+      "fen": "4R1k1/1p4pp/p4pb1/P1pr4/2N5/2R3P1/1P3P1P/6K1 b - - 0 33",
+      "move": "Rxe8+",
+      "arrow": [
+        "e7",
+        "e8"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Slips with 36.Rc7",
+      "body": "White plays 36.Rc7 to hit Black's bishop, but it proves to be a turning point. The evaluation plunges from -1.31 to -2.13, giving Black a winning advantage of over two pawns. Choosing 36.Rc8 instead would have kept White in the fight by exerting back-rank pressure.",
+      "ply": 71,
+      "fen": "4b1k1/1pR3pp/p4p2/P7/8/4N1P1/1r3P1P/6K1 b - - 1 36",
+      "move": "Rc7",
+      "arrow": [
+        "c5",
+        "c7"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "King Steps Up on 54...Kg5",
+      "body": "Black secures the king on 54...Kg5, keeping the decisive evaluation of -5.32 intact. Black is completely winning with an extra passed pawn marching down the board alongside an active king. White had seen enough and conceded the game.",
+      "ply": 108,
+      "fen": "8/8/5p2/p5k1/2R5/r7/6K1/8 w - - 2 55",
+      "move": "Kg5",
+      "arrow": [
+        "f4",
+        "g5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/101-final-campeonato-argentino-superior-argentine-championship/round-9/WqxOEC5W/d23Hg6bJ"
+}

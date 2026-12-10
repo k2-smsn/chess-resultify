@@ -1,0 +1,112 @@
+{
+  "id": "immwJPtk",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-09",
+  "round": "Semifinale Spareggi",
+  "stage": "Semifinal, Tiebreaks",
+  "white": {
+    "name": "Barp, Alberto",
+    "rating": 2459,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Moroni, Luca Jr",
+    "rating": 2556,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "A sharp tactical Catalan decided by a catastrophic blunder makes this clash a must read.",
+  "keywords": [
+    {
+      "text": "sharp tactical Catalan",
+      "tier": "gold"
+    },
+    {
+      "text": "catastrophic blunder",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black steps out of theory",
+      "body": "With 14...Nxe5, Black departs from established opening theory and exchanges knights on e5. The move nudges the evaluation from +0.22 to +0.48, leaving White with a slight edge. Both sides retain active play in a balanced position.",
+      "ply": 28,
+      "fen": "r1b1r1k1/pp2bppp/1q3n2/4n3/2Pp1B2/6P1/PP1N1PBP/R2QR1K1 w - - 0 15",
+      "move": "Nxe5",
+      "arrow": [
+        "c6",
+        "e5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White relinquishes piece activity",
+      "body": "White opts for 22.Nxe7+, trading on e7 with check. This turning point deepens Black's advantage as the evaluation drops from -1.36 to -1.97, giving Black a nearly two-pawn advantage. The engine preferred 22.Ne5, which would have kept White closer to equality.",
+      "ply": 43,
+      "fen": "4r1k1/1B1rNppp/p4n2/5b2/2P2B2/1R1p2P1/P1q2P1P/R2Q2K1 b - - 0 22",
+      "move": "Nxe7+",
+      "arrow": [
+        "c6",
+        "e7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Time trouble costs White accuracy",
+      "body": "Under time pressure with just 58 seconds on the clock, White plays 23.Bf3. The evaluation shifts from -1.73 to -1.91, keeping Black firmly in control. White could have put up stiffer resistance with 23.Bd2.",
+      "ply": 45,
+      "fen": "4r1k1/4rppp/p4n2/5b2/2P2B2/1R1p1BP1/P1q2P1P/R2Q2K1 b - - 1 23",
+      "move": "Bf3",
+      "arrow": [
+        "b7",
+        "f3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black lets White back in",
+      "body": "Black attacks White's bishop with 24...Ng4, but this turning point reduces Black's edge. The evaluation climbs from -2.14 back to -0.98, giving White practical chances to survive. Black would have maintained a decisive plus with 24...h5.",
+      "ply": 48,
+      "fen": "4r1k1/4rppp/p7/5b2/2q3n1/1R1pBBP1/P4P1P/R2Q2K1 w - - 2 25",
+      "move": "Ng4",
+      "arrow": [
+        "f6",
+        "g4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A decisive blunder by White",
+      "body": "White errs with 25.Bg5, which proves to be a fatal blunder. The evaluation collapses from -0.98 to -5.27, leaving Black completely winning. Simply playing 25.Bxg4 would have preserved White's fighting chances.",
+      "ply": 49,
+      "fen": "4r1k1/4rppp/p7/5bB1/2q3n1/1R1p1BP1/P4P1P/R2Q2K1 b - - 3 25",
+      "move": "Bg5",
+      "arrow": [
+        "e3",
+        "g5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Black captures the decisive rook",
+      "body": "Black concludes the tactical sequence with 30...Qxd3, picking up the rook on d3. The evaluation moves from -5.79 to -6.09, confirming an overwhelmingly won position for Black. With decisive material in hand, Black sealed the victory.",
+      "ply": 60,
+      "fen": "6k1/6pp/p4p2/6B1/6b1/3q2P1/P4P1P/4R1K1 w - - 0 31",
+      "move": "Qxd3",
+      "arrow": [
+        "d4",
+        "d3"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/semifinale-spareggi/iR0OD221/immwJPtk"
+}

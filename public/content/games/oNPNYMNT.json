@@ -1,0 +1,156 @@
+{
+  "id": "oNPNYMNT",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-09",
+  "round": "Semifinale Spareggi",
+  "stage": "Semifinal, Tiebreaks",
+  "white": {
+    "name": "Di Benedetto, Edoardo",
+    "rating": 2482,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Lodici, Lorenzo",
+    "rating": 2549,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 3,
+  "verdict": "A dramatic endgame blunder decided the draw, making this rollercoaster battle an unmissable must read.",
+  "keywords": [
+    {
+      "text": "dramatic endgame blunder",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White steps out of theory",
+      "body": "White pushes 13.f4 to reinforce the center and stake out kingside space. The move departs from established opening theory and nudges the evaluation from +0.08 to -0.25. The position remains balanced, though Black gains comfortable equality.",
+      "ply": 25,
+      "fen": "r2qr1k1/1bpn1ppp/pp1b1n2/3pN3/3P1P2/1PN3P1/PBQ1P1BP/R4RK1 b - - 0 13",
+      "move": "f4",
+      "arrow": [
+        "f2",
+        "f4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White blunders with a bishop capture",
+      "body": "White plays 30.Bxd5, eliminating the d5-pawn but leaving key defensive points vulnerable. This blunder causes the evaluation to drop from +0.11 to -1.86, handing Black a clear advantage. Instead, 30.e4 would have maintained equality.",
+      "ply": 59,
+      "fen": "r3r1k1/1bp1qnpp/pp3p2/3B1n2/PP1P4/1Q2P1P1/1B1N3P/R3R1K1 b - - 0 30",
+      "move": "Bxd5",
+      "arrow": [
+        "g2",
+        "d5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black reduces the advantage",
+      "body": "Black captures the e3-pawn with 31...Nxe3. This turning point sees the evaluation rise from -1.81 to -0.91, letting White back into the contest. Black could have kept a decisive edge with 31...Qxb4.",
+      "ply": 62,
+      "fen": "r3r1k1/2p1qnpp/pp3p2/3Q4/PP1P4/4n1P1/1B1N3P/R3R1K1 w - - 0 32",
+      "move": "Nxe3",
+      "arrow": [
+        "f5",
+        "e3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White slips in the rook endgame",
+      "body": "White plays 34.Rac1 to contest the open c-file. The move proves inaccurate as the evaluation shifts from -0.77 to -2.14, giving Black a substantial advantage. Defending with 34.Nf1 would have kept White within striking distance of a draw.",
+      "ply": 67,
+      "fen": "r5k1/2p2npp/pp2rp2/8/PP1P4/4n1P1/1B1N3P/2R1R1K1 b - - 1 34",
+      "move": "Rac1",
+      "arrow": [
+        "a1",
+        "c1"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black blunders back equality",
+      "body": "Black retreats with 35...Nd6, attempting to control key central squares. This blunder drops Black's advantage completely, shifting the evaluation from -1.86 to +0.01. Choosing 35...Ng5 instead would have retained Black's clear lead.",
+      "ply": 70,
+      "fen": "4r1k1/2R3pp/pp1nrp2/8/PP1P4/4n1P1/1B1N3P/4R1K1 w - - 1 36",
+      "move": "Nd6",
+      "arrow": [
+        "f7",
+        "d6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A costly pawn grab",
+      "body": "Black takes the pawn with 50...Rxg4, but gives White's passed pawn room to advance. The evaluation climbs from +1.14 to +2.50, marking a turning point where White becomes winning. Black should have played 50...Kf7 to keep the margin manageable.",
+      "ply": 100,
+      "fen": "8/7p/1pRK1pk1/p2P2p1/P5r1/8/7P/8 w - - 0 51",
+      "move": "Rxg4",
+      "arrow": [
+        "e4",
+        "g4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black sacrifices the rook",
+      "body": "Black gives up the rook with 55...Rxd7+ to remove White's dangerous passed pawn. This sacrifice pushes the evaluation from +4.51 to +5.24, leaving White with a completely winning endgame. Engine analysis prefers 55...b5, though White remains clearly ahead in either case.",
+      "ply": 110,
+      "fen": "8/3rK2p/1p3R2/p5pk/8/8/7P/8 w - - 0 56",
+      "move": "Rxd7+",
+      "arrow": [
+        "d4",
+        "d7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A shocking endgame blunder",
+      "body": "White advances with 60.h3, intending to challenge Black's pawns. This major blunder throws away a winning +8.12 evaluation down to +0.00. White would have preserved an easily winning position with 60.Rxa5.",
+      "ply": 119,
+      "fen": "8/8/4K3/pR4p1/5k1p/7P/8/8 b - - 0 60",
+      "move": "h3",
+      "arrow": [
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black finds the only move",
+      "body": "Black steps up with 74...Kg2, walking into a check to secure the draw. This sacrifice is the only move that maintains the +0.00 evaluation. Any other king move would have spoiled the drawing setup.",
+      "ply": 148,
+      "fen": "8/8/8/8/6K1/8/6k1/R6q w - - 4 75",
+      "move": "Kg2",
+      "arrow": [
+        "f1",
+        "g2"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Bare kings conclude the draw",
+      "body": "Black captures the rook with 75...Kxh1, leaving neither side with any mating material. The evaluation stays level at +0.00. The game concludes in an immediate draw.",
+      "ply": 150,
+      "fen": "8/8/8/8/6K1/8/8/7k w - - 0 76",
+      "move": "Kxh1",
+      "arrow": [
+        "g2",
+        "h1"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/semifinale-spareggi/iR0OD221/oNPNYMNT"
+}

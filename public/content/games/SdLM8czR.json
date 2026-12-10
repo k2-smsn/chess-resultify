@@ -1,0 +1,60 @@
+{
+  "id": "SdLM8czR",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-09",
+  "round": "Semifinale Spareggi",
+  "stage": "Semifinal, Tiebreaks",
+  "white": {
+    "name": "Moroni, Luca Jr",
+    "rating": 2556,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Barp, Alberto",
+    "rating": 2459,
+    "title": "IM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A quiet and uneventful draw offers little excitement, making this balanced encounter safe to skip.",
+  "keywords": [
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "safe to skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black leaves theory with 12...Rc8",
+      "body": "Black activates the rook along the c-file with 12...Rc8, stepping out of book preparation. The evaluation barely shifts from +0.35 to +0.38 pawns, preserving a tiny pull for White. The position remains level with both players soundly coordinated.",
+      "ply": 24,
+      "fen": "2rq1rk1/pp3pp1/2n2n1p/2bp4/6b1/1PN2NP1/PB2PPBP/2RQ1RK1 w - - 2 13",
+      "move": "Rc8",
+      "arrow": [
+        "a8",
+        "c8"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "A quiet finish with 40...Rd5",
+      "body": "Black plays 40...Rd5 to challenge White's rook and repeat the position. The engine evaluation remains dead even at +0.00 pawns. The move confirms an equal endgame and brings the encounter to a peaceful finish.",
+      "ply": 80,
+      "fen": "8/1p3k2/p3bp1p/2Rr3P/3BpP2/1P2P3/P4K2/8 w - - 7 41",
+      "move": "Rd5",
+      "arrow": [
+        "d7",
+        "d5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/semifinale-spareggi/iR0OD221/SdLM8czR"
+}

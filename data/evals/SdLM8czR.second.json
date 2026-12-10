@@ -1,0 +1,27 @@
+{
+  "depth": 18,
+  "evals": {
+    "24": {"cp":54,"mate":null,"best":"f8e8"},
+    "25": {"cp":41,"mate":null,"best":"c3d5"},
+    "26": {"cp":52,"mate":null,"best":"g4f5"},
+    "32": {"cp":47,"mate":null,"best":"d8b6"},
+    "33": {"cp":30,"mate":null,"best":"c5c2"},
+    "37": {"cp":58,"mate":null,"best":"e2e3"},
+    "41": {"cp":69,"mate":null,"best":"c1c5"},
+    "42": {"cp":69,"mate":null,"best":"d7e7"},
+    "43": {"cp":68,"mate":null,"best":"b3b4"},
+    "44": {"cp":84,"mate":null,"best":"d7c7"},
+    "45": {"cp":58,"mate":null,"best":"g1h2"},
+    "52": {"cp":63,"mate":null,"best":"c6b4"},
+    "53": {"cp":61,"mate":null,"best":"h4h5"},
+    "60": {"cp":37,"mate":null,"best":"a7a6"},
+    "61": {"cp":23,"mate":null,"best":"h4h5"},
+    "63": {"cp":17,"mate":null,"best":"g2f3"},
+    "64": {"cp":57,"mate":null,"best":"b7b6"},
+    "74": {"cp":237,"mate":null,"best":"f7f8"},
+    "76": {"cp":7,"mate":null,"best":"e6d5"},
+    "77": {"cp":0,"mate":null,"best":"c5c1"},
+    "78": {"cp":153,"mate":null,"best":"f7f8"},
+    "80": {"cp":7,"mate":null,"best":"e6d5"}
+  }
+}

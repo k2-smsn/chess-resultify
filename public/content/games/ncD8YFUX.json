@@ -1,0 +1,60 @@
+{
+  "id": "ncD8YFUX",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-09",
+  "round": "Semifinale Spareggi",
+  "stage": "Semifinal, Tiebreaks",
+  "white": {
+    "name": "Lodici, Lorenzo",
+    "rating": 2549,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Di Benedetto, Edoardo",
+    "rating": 2482,
+    "title": "IM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A one-sided kingside attack quickly decided the contest, making this straightforward victory safe to skip.",
+  "keywords": [
+    {
+      "text": "kingside attack",
+      "tier": "grey"
+    },
+    {
+      "text": "safe to skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black Steps Out of Theory",
+      "body": "Black plays 8...O-O to secure the king, making the first move out of book. The evaluation ticks slightly upward from +0.41 to +0.66 in White's favour. White retains a pleasant opening edge and easy development.",
+      "ply": 16,
+      "fen": "rn1q1rk1/pppb1ppp/4pb2/8/3PN3/2P2N2/PP3PPP/R2QKB1R w KQ - 1 9",
+      "move": "O-O",
+      "arrow": [
+        "e8",
+        "g8"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "White Concludes the Attack",
+      "body": "With 30.Rxf8, White captures Black's rook to wrap up the tactical sequence. The evaluation holds firm at +5.73, leaving White ahead by nearly six pawns. With crushing material superiority and Black's king paralyzed, the game comes to an end.",
+      "ply": 59,
+      "fen": "5R1b/pp1r2k1/2p1p1B1/8/8/2P5/PP3PPR/1K6 b - - 0 30",
+      "move": "Rxf8",
+      "arrow": [
+        "f3",
+        "f8"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/semifinale-spareggi/iR0OD221/ncD8YFUX"
+}

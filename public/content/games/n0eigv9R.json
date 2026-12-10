@@ -1,0 +1,112 @@
+{
+  "id": "n0eigv9R",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-09",
+  "round": "Semifinale Spareggi",
+  "stage": "Semifinal, Tiebreaks",
+  "white": {
+    "name": "Moroni, Luca Jr",
+    "rating": 2556,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Barp, Alberto",
+    "rating": 2459,
+    "title": "IM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "Severe blunders in time trouble handed White a mating attack, making this dramatic tiebreak game a must-read tactical spectacle.",
+  "keywords": [
+    {
+      "text": "Severe blunders",
+      "tier": "gold"
+    },
+    {
+      "text": "mating attack",
+      "tier": "gold"
+    },
+    {
+      "text": "must-read tactical spectacle",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Leaving Book Early",
+      "body": "Black captures on c4 to release central tension, stepping away from established theory. The position remains roughly balanced, though White gains a tiny edge at +0.47. Both sides retain active piece play in the unfolding middlegame.",
+      "ply": 14,
+      "fen": "r1bq1rk1/pppnbppp/4pn2/8/2p5/2NP1NP1/PP2PPBP/R1BQ1RK1 w - - 0 8",
+      "move": "dxc4",
+      "arrow": [
+        "d5",
+        "c4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Retreating Under Time Pressure",
+      "body": "Facing severe time pressure with just 44 seconds left on the clock, Black retreats the bishop to e6. The move keeps Black slightly better at -0.38 pawn. The game remains sharp as both sides maneuver around the kingside.",
+      "ply": 68,
+      "fen": "5r1k/1p1qr1pp/2p1b3/6R1/pPP1Pp1Q/5B2/P4P1P/6RK w - - 9 35",
+      "move": "Be6",
+      "arrow": [
+        "h3",
+        "e6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Fatal Blunder on e5",
+      "body": "Black blunders by taking the e5 pawn with 37...Rxe5, instantly ruining a balanced position. The evaluation leaps from +0.17 to +3.30, giving White a winning advantage. Playing 37...Qd8 was necessary to hold equality and safeguard the position.",
+      "ply": 74,
+      "fen": "5rbk/1p4pp/2p5/4r1R1/pPPqBp1Q/5P2/P6P/6RK w - - 0 38",
+      "move": "Rxe5",
+      "arrow": [
+        "e7",
+        "e5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Decisive Bishop Sacrifice",
+      "body": "White immediately launches a winning blow with the bishop sacrifice 38.Bxh7. The evaluation remains near +3.25, confirming White's decisive superiority. Black's defensive barrier is broken, exposing the king to fatal threats.",
+      "ply": 75,
+      "fen": "5rbk/1p4pB/2p5/4r1R1/pPPq1p1Q/5P2/P6P/6RK b - - 0 38",
+      "move": "Bxh7",
+      "arrow": [
+        "e4",
+        "h7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Walking Into Forced Mate",
+      "body": "Black blunders again with 38...Rxg5, accelerating the loss into a forced mate in three. White now has an unstoppable mating sequence. Black had to offer queen sacrifices with 38...Qxg1+ to survive longer, though White was still winning.",
+      "ply": 76,
+      "fen": "5rbk/1p4pB/2p5/6r1/pPPq1p1Q/5P2/P6P/6RK w - - 0 39",
+      "move": "Rxg5",
+      "arrow": [
+        "e5",
+        "g5"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "The Clinching Discovered Check",
+      "body": "White plays 39.Bg6+, unmasking a deadly discovered check from the queen. The move shortens the evaluation to mate in two. With the mating net closed, Black is completely defenseless.",
+      "ply": 77,
+      "fen": "5rbk/1p4p1/2p3B1/6r1/pPPq1p1Q/5P2/P6P/6RK b - - 1 39",
+      "move": "Bg6+",
+      "arrow": [
+        "h7",
+        "g6"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/semifinale-spareggi/iR0OD221/n0eigv9R"
+}

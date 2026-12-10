@@ -1,0 +1,29 @@
+{
+  "depth": 18,
+  "evals": {
+    "16": {"cp":50,"mate":null,"best":"c7c6"},
+    "17": {"cp":50,"mate":null,"best":"a2a3"},
+    "18": {"cp":70,"mate":null,"best":"f8e8"},
+    "21": {"cp":28,"mate":null,"best":"c3a4"},
+    "22": {"cp":30,"mate":null,"best":"h7h6"},
+    "24": {"cp":18,"mate":null,"best":"h7h6"},
+    "30": {"cp":1,"mate":null,"best":"d7c5"},
+    "31": {"cp":-21,"mate":null,"best":"g2h3"},
+    "32": {"cp":26,"mate":null,"best":"f8e7"},
+    "33": {"cp":-35,"mate":null,"best":"b2a3"},
+    "39": {"cp":12,"mate":null,"best":"g2h3"},
+    "40": {"cp":38,"mate":null,"best":"f5e4"},
+    "43": {"cp":-25,"mate":null,"best":"c2e2"},
+    "46": {"cp":81,"mate":null,"best":"e6h3"},
+    "50": {"cp":-17,"mate":null,"best":"g7g6"},
+    "51": {"cp":-40,"mate":null,"best":"c4c5"},
+    "52": {"cp":59,"mate":null,"best":"g7g6"},
+    "58": {"cp":3,"mate":null,"best":"h3e6"},
+    "61": {"cp":-8,"mate":null,"best":"g5g1"},
+    "64": {"cp":66,"mate":null,"best":"e7f7"},
+    "67": {"cp":-92,"mate":null,"best":"h6h5"},
+    "68": {"cp":75,"mate":null,"best":"e7f7"},
+    "71": {"cp":-18,"mate":null,"best":"g5h5"},
+    "73": {"cp":0,"mate":null,"best":"e4b1"}
+  }
+}

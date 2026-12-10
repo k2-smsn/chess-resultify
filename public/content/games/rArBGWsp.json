@@ -1,0 +1,132 @@
+{
+  "id": "rArBGWsp",
+  "eventId": "F1ykJlgW",
+  "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+  "date": "2026-11-29",
+  "round": "Round 9",
+  "stage": "Round 9",
+  "white": {
+    "name": "Francisco Guecamburu, Candela Be",
+    "rating": 2257,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Peralta, Fernando",
+    "rating": 2546,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "Tactical blunders and wild swings decided this thrilling encounter, making it a must-read clash of sharp counterattacks.",
+  "keywords": [
+    {
+      "text": "Tactical blunders",
+      "tier": "gold"
+    },
+    {
+      "text": "must-read clash",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black Leaves Opening Theory",
+      "body": "Black steps away from established theory with 12...Bf6. The evaluation shifts only slightly from +0.40 to +0.47, leaving White with a slight edge. The game remains balanced and strategically rich.",
+      "ply": 24,
+      "fen": "r1bq1rk1/1p1n1p1p/2pp1bp1/p1nPp3/2P1P1P1/P1N1B2P/1P1NBP2/R2QK2R w KQ - 1 13",
+      "move": "Bf6",
+      "arrow": [
+        "g7",
+        "f6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Blunders Queen Placement",
+      "body": "White blunders with 19.Qc2, attacking Black's rook on e4. The evaluation crashes from equality at +0.00 to -2.20, handing Black a decisive advantage. The better move 19.h4 would have kept the game completely level.",
+      "ply": 37,
+      "fen": "2bq1rk1/1p1nbp1p/3p2p1/3Pp1P1/4r3/P3BN1P/1PQ1BP2/1R2K2R b K - 1 19",
+      "move": "Qc2",
+      "arrow": [
+        "b3",
+        "c2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Knight Advance Under Time Pressure",
+      "body": "Black plays 22...Ne4 while low on the clock with 8:23 remaining. The evaluation remains heavily in Black's favor, shifting only from -2.78 to -2.63. The engine preferred 22...Bf5, which would have retained an even larger plus.",
+      "ply": 44,
+      "fen": "2bq1rk1/1p3p1p/3p2p1/3Pp1b1/4n3/P1Q1PN1P/1P2B3/2R1K2R w K - 2 23",
+      "move": "Ne4",
+      "arrow": [
+        "c5",
+        "e4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Bishop Check Relinquishes Control",
+      "body": "Black delivers a check with 24...Bh4+, which acts as a turning point. The evaluation drops from -2.51 to -1.04, allowing White back into the contest. Finding 24...Nc5 would have kept a decisive lead for Black.",
+      "ply": 48,
+      "fen": "3q1rk1/1p3p1p/3p2p1/3Ppb2/1QR1n2b/P3PN1P/1P2B3/4K2R w K - 6 25",
+      "move": "Bh4+",
+      "arrow": [
+        "g5",
+        "h4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Knight Capture Gives Away Chances",
+      "body": "White blunders immediately by capturing the bishop with 25.Nxh4. The evaluation collapses from -1.04 to -3.81, leaving Black winning. Playing 25.Kf1 was necessary to keep White in the fight.",
+      "ply": 49,
+      "fen": "3q1rk1/1p3p1p/3p2p1/3Ppb2/1QR1n2N/P3P2P/1P2B3/4K2R b K - 0 25",
+      "move": "Nxh4",
+      "arrow": [
+        "f3",
+        "h4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Finds Only Move",
+      "body": "Black plays 27...Qg2, which is the only move to maintain the winning advantage. The evaluation holds firm at -3.86 compared to -3.74 before the move. Black attacks White's rook and keeps decisive pressure.",
+      "ply": 54,
+      "fen": "5rk1/1p3p1p/3p2p1/3Ppb2/1Q2R3/P3P2P/1P2B1q1/3K3R w - - 1 28",
+      "move": "Qg2",
+      "arrow": [
+        "g3",
+        "g2"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Inaccurate Queen Capture",
+      "body": "Black errs with 28...Qxe4, throwing away a large portion of the advantage. The evaluation drops from -4.10 to -1.63, making Black's winning task much more complicated. Capturing with 28...Bxe4 would have maintained a crushing advantage.",
+      "ply": 56,
+      "fen": "5rk1/1p3p1p/3p2p1/3Ppb2/1Q2q3/P3P2P/1P2B3/3K1R2 w - - 0 29",
+      "move": "Qxe4",
+      "arrow": [
+        "g2",
+        "e4"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Black Traps White Rook",
+      "body": "Black plays 31...Bf5 to attack the rook on f6, cementing a completely winning position. The evaluation settles at -4.33 as White has no viable defense against the material losses.",
+      "ply": 62,
+      "fen": "3r2k1/1p3p1p/3p1Rp1/3Ppb2/2B5/P3P2P/1P6/3K4 w - - 4 32",
+      "move": "Bf5",
+      "arrow": [
+        "e4",
+        "f5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/101-final-campeonato-argentino-superior-argentine-championship/round-9/WqxOEC5W/rArBGWsp"
+}

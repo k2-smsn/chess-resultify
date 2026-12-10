@@ -1,0 +1,88 @@
+{
+  "id": "khnXeGdu",
+  "eventId": "F1ykJlgW",
+  "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+  "date": "2026-12-09",
+  "round": "Round 9",
+  "stage": "Round 9",
+  "white": {
+    "name": "Flores, Diego",
+    "rating": 2568,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Valerga, Diego",
+    "rating": 2446,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "blue",
+  "readMinutes": 1,
+  "verdict": "Solid play in a balanced rook endgame ensured a draw, making it a reliable study of precise endgame defense.",
+  "keywords": [
+    {
+      "text": "Solid play",
+      "tier": "blue"
+    },
+    {
+      "text": "balanced rook endgame",
+      "tier": "blue"
+    },
+    {
+      "text": "draw",
+      "tier": "blue"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White strikes with 9.e4",
+      "body": "White plays 9.e4 to challenge the center and gain space, stepping away from established opening theory. The move shifts the evaluation slightly from +0.17 to +0.04, keeping the game completely balanced. Both sides have equal chances as minor pieces prepare to trade off.",
+      "ply": 17,
+      "fen": "rnbqr1k1/ppp2ppp/3b4/3np3/4P3/1P3NP1/PB1P1PBP/RN1Q1RK1 b - - 0 9",
+      "move": "e4",
+      "arrow": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black finds 37...Kc4",
+      "body": "Black marches toward White's passed pawn with 37...Kc4. This is an only move that holds the balance and keeps the evaluation at +0.00. It secures the b4-pawn and prevents White from obtaining an edge on the queenside.",
+      "ply": 74,
+      "fen": "2r5/1R6/7p/1p3p2/1Pk5/6P1/5PKP/8 w - - 1 38",
+      "move": "Kc4",
+      "arrow": [
+        "d5",
+        "c4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White advances with 48.Kh4",
+      "body": "White steps up with 48.Kh4 to shepherd the kingside pawns just as Black is about to promote. This is an only move that maintains a level position at +0.00. It ensures White generates sufficient counterplay before Black's queen can consolidate.",
+      "ply": 95,
+      "fen": "8/8/8/1R6/2r3PK/8/1pk2P2/8 b - - 1 48",
+      "move": "Kh4",
+      "arrow": [
+        "g3",
+        "h4"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "The game concludes with 50...Rf4",
+      "body": "Black responds with 50...Rf4 to attack the f2-pawn and check White's advance. The evaluation sits firmly at +0.00 with all winning chances exhausted for both players. The game concludes in a well-earned draw.",
+      "ply": 100,
+      "fen": "8/8/8/7K/5rP1/8/5P2/1k6 w - - 2 51",
+      "move": "Rf4",
+      "arrow": [
+        "c4",
+        "f4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/101-final-campeonato-argentino-superior-argentine-championship/round-9/WqxOEC5W/khnXeGdu"
+}

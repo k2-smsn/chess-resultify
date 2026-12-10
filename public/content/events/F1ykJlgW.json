@@ -1,0 +1,91 @@
+{
+  "id": "F1ykJlgW",
+  "name": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+  "url": "https://lichess.org/broadcast/-/F1ykJlgW",
+  "games": [
+    {
+      "id": "khnXeGdu",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Flores, Diego",
+        "rating": 2568,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Valerga, Diego",
+        "rating": 2446,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "Solid play in a balanced rook endgame ensured a draw, making it a reliable study of precise endgame defense."
+    },
+    {
+      "id": "d23Hg6bJ",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Perez, Maximiliano",
+        "rating": 2359,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Perez Ponsa, Federico",
+        "rating": 2546,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "A solid endgame conversion by Black decided the struggle after White slipped in the rook ending, offering a clean, instructive model."
+    },
+    {
+      "id": "apdUz92U",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Petti, Luca Giovanni",
+        "rating": 2387,
+        "title": "FM"
+      },
+      "black": {
+        "name": "Ocampos, Ian",
+        "rating": 2305,
+        "title": "FM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Mutual endgame blunders and a missed mate in six decided this wild draw, making it a must read roller coaster."
+    },
+    {
+      "id": "rArBGWsp",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-11-29",
+      "stage": "Round 9",
+      "white": {
+        "name": "Francisco Guecamburu, Candela Be",
+        "rating": 2257,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Peralta, Fernando",
+        "rating": 2546,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Tactical blunders and wild swings decided this thrilling encounter, making it a must-read clash of sharp counterattacks."
+    }
+  ]
+}

@@ -1,6 +1,195 @@
 {
-  "updatedAt": "2026-12-09T17:08:43.757Z",
+  "updatedAt": "2026-12-10T01:06:30.447Z",
   "games": [
+    {
+      "id": "khnXeGdu",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Flores, Diego",
+        "rating": 2568,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Valerga, Diego",
+        "rating": 2446,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "Solid play in a balanced rook endgame ensured a draw, making it a reliable study of precise endgame defense."
+    },
+    {
+      "id": "d23Hg6bJ",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Perez, Maximiliano",
+        "rating": 2359,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Perez Ponsa, Federico",
+        "rating": 2546,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "A solid endgame conversion by Black decided the struggle after White slipped in the rook ending, offering a clean, instructive model."
+    },
+    {
+      "id": "apdUz92U",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-12-09",
+      "stage": "Round 9",
+      "white": {
+        "name": "Petti, Luca Giovanni",
+        "rating": 2387,
+        "title": "FM"
+      },
+      "black": {
+        "name": "Ocampos, Ian",
+        "rating": 2305,
+        "title": "FM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Mutual endgame blunders and a missed mate in six decided this wild draw, making it a must read roller coaster."
+    },
+    {
+      "id": "oNPNYMNT",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-09",
+      "stage": "Semifinal, Tiebreaks",
+      "white": {
+        "name": "Di Benedetto, Edoardo",
+        "rating": 2482,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Lodici, Lorenzo",
+        "rating": 2549,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A dramatic endgame blunder decided the draw, making this rollercoaster battle an unmissable must read."
+    },
+    {
+      "id": "tnkRThsN",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-09",
+      "stage": "Semifinal, Tiebreaks",
+      "white": {
+        "name": "Barp, Alberto",
+        "rating": 2459,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Moroni, Luca Jr",
+        "rating": 2556,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "This quiet theoretical duel quickly petered out into a harmless draw, making it an easy skip for readers seeking excitement."
+    },
+    {
+      "id": "ncD8YFUX",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-09",
+      "stage": "Semifinal, Tiebreaks",
+      "white": {
+        "name": "Lodici, Lorenzo",
+        "rating": 2549,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Di Benedetto, Edoardo",
+        "rating": 2482,
+        "title": "IM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A one-sided kingside attack quickly decided the contest, making this straightforward victory safe to skip."
+    },
+    {
+      "id": "SdLM8czR",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-09",
+      "stage": "Semifinal, Tiebreaks",
+      "white": {
+        "name": "Moroni, Luca Jr",
+        "rating": 2556,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Barp, Alberto",
+        "rating": 2459,
+        "title": "IM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet and uneventful draw offers little excitement, making this balanced encounter safe to skip."
+    },
+    {
+      "id": "n0eigv9R",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-09",
+      "stage": "Semifinal, Tiebreaks",
+      "white": {
+        "name": "Moroni, Luca Jr",
+        "rating": 2556,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Barp, Alberto",
+        "rating": 2459,
+        "title": "IM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Severe blunders in time trouble handed White a mating attack, making this dramatic tiebreak game a must-read tactical spectacle."
+    },
+    {
+      "id": "immwJPtk",
+      "eventId": "UBCejtKQ",
+      "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+      "date": "2026-12-09",
+      "stage": "Semifinal, Tiebreaks",
+      "white": {
+        "name": "Barp, Alberto",
+        "rating": 2459,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Moroni, Luca Jr",
+        "rating": 2556,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A sharp tactical Catalan decided by a catastrophic blunder makes this clash a must read."
+    },
     {
       "id": "Og0UBI1D",
       "eventId": "RK4Hpyz4",
@@ -84,6 +273,27 @@
       "timeControl": "classical",
       "tier": "grey",
       "verdict": "A completely peaceful draw straight out of opening theory that you can safely skip."
+    },
+    {
+      "id": "rArBGWsp",
+      "eventId": "F1ykJlgW",
+      "eventName": "101 Final Campeonato Argentino Superior (Argentine Championship)",
+      "date": "2026-11-29",
+      "stage": "Round 9",
+      "white": {
+        "name": "Francisco Guecamburu, Candela Be",
+        "rating": 2257,
+        "title": "IM"
+      },
+      "black": {
+        "name": "Peralta, Fernando",
+        "rating": 2546,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Tactical blunders and wild swings decided this thrilling encounter, making it a must-read clash of sharp counterattacks."
     },
     {
       "id": "sD9adieq",
