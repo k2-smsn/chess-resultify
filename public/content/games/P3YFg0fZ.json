@@ -1,0 +1,60 @@
+{
+  "id": "P3YFg0fZ",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-10-28",
+  "round": "Finale Round 2",
+  "stage": "Final, G2",
+  "white": {
+    "name": "Moroni, Luca Jr",
+    "rating": 2556,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Lodici, Lorenzo",
+    "rating": 2549,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A quiet Queen's Gambit Declined led to a completely balanced endgame and an uneventful draw, making this game an easy skip.",
+  "keywords": [
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "easy skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White leaves book with 14.Rc1",
+      "body": "White departs from established theory by placing the rook on the half-open file with 14.Rc1. The evaluation barely changes, shifting from +0.24 to +0.21 pawns, which keeps the game level. Neither side possesses any meaningful imbalances to claim an edge.",
+      "ply": 27,
+      "fen": "r3k2r/pp3p2/1npb1pb1/3p3p/3P3P/2N1P1PN/PP1K1P2/2R2B1R b kq - 2 14",
+      "move": "Rc1",
+      "arrow": [
+        "a1",
+        "c1"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "The peaceful finish with 36.Nc5plus",
+      "body": "White plays 36.Nc5+ to deliver a check in the simplified ending. The evaluation remains locked at dead equality at +0.00 pawns. With no breakthrough available for either player, the game concludes in a draw.",
+      "ply": 71,
+      "fen": "8/1p2b1R1/2p1k3/p1N2r2/P1pP4/5P2/1PK5/8 b - - 4 36",
+      "move": "Nc5+",
+      "arrow": [
+        "e4",
+        "c5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/finale-round-2/W19I9dSQ/P3YFg0fZ"
+}

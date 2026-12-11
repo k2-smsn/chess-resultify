@@ -1,0 +1,23 @@
+{
+  "depth": 18,
+  "evals": [
+    {"cp":30,"mate":null,"best":"e2e4"},
+    {"cp":28,"mate":null,"best":"g8f6"},
+    {"cp":29,"mate":null,"best":"c2c4"},
+    {"cp":27,"mate":null,"best":"g8f6"},
+    {"cp":28,"mate":null,"best":"c2c4"},
+    {"cp":25,"mate":null,"best":"c7c6"},
+    {"cp":24,"mate":null,"best":"e2e3"},
+    {"cp":30,"mate":null,"best":"c8f5"},
+    {"cp":28,"mate":null,"best":"b1c3"},
+    {"cp":25,"mate":null,"best":"e7e6"},
+    {"cp":32,"mate":null,"best":"f3h4"},
+    {"cp":0,"mate":null,"best":"f5g6"},
+    {"cp":15,"mate":null,"best":"d1d3"},
+    {"cp":13,"mate":null,"best":"f8b4"},
+    {"cp":18,"mate":null,"best":"e1g1"},
+    {"cp":21,"mate":null,"best":"f8b4"},
+    {"cp":33,"mate":null,"best":"e3e4"},
+    {"cp":20,"mate":null,"best":"e8g8"}
+  ]
+}

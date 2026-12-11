@@ -1,0 +1,60 @@
+{
+  "id": "x64fxu00",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Caletka, Radomir",
+    "rating": 2233,
+    "title": "FM"
+  },
+  "black": {
+    "name": "Rasik, Vitezslav",
+    "rating": 2362,
+    "title": "GM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A quiet King's Indian ended in an early draw without major tactical drama, making this game an easy skip.",
+  "keywords": [
+    {
+      "text": "early draw",
+      "tier": "grey"
+    },
+    {
+      "text": "easy skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "14.Qc2 leaves opening theory",
+      "body": "White steps away from book lines with 14.Qc2 to develop the queen. The evaluation drops from +0.44 to +0.26, keeping the balance close to equal. Neither player has any notable advantage.",
+      "ply": 27,
+      "fen": "1r1q1rk1/1p3pbp/p2pbnp1/n1p5/P1P5/1PN3P1/1BQNPPBP/R4RK1 b - - 1 14",
+      "move": "Qc2",
+      "arrow": [
+        "d1",
+        "c2"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Peace agreed after 28...h5",
+      "body": "Black advances on the kingside with 28...h5 as the final move of the game. The evaluation moves from -0.92 to -0.77, leaving Black slightly ahead. The players agreed to a draw in this position.",
+      "ply": 56,
+      "fen": "1r2r1k1/3n1pb1/1qbp2p1/p1p4p/2PnPP2/1PBQ2PP/N2N2BK/1R2R3 w - - 0 29",
+      "move": "h5",
+      "arrow": [
+        "h7",
+        "h5"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/x64fxu00"
+}

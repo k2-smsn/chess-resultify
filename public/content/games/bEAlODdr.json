@@ -1,0 +1,60 @@
+{
+  "id": "bEAlODdr",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Cvek, Robert",
+    "rating": 2387,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Malik, Jan",
+    "rating": 2237,
+    "title": "FM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "This game ended in an uneventful early draw right out of theory, making it an easy skip.",
+  "keywords": [
+    {
+      "text": "uneventful early draw",
+      "tier": "grey"
+    },
+    {
+      "text": "easy skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "First Move Out of Theory",
+      "body": "White plays 9.Rd1 to place the rook along the central d-file and leave established opening lines. The evaluation drops slightly from +0.33 to +0.20, keeping the position completely balanced. Neither side holds any tangible advantage.",
+      "ply": 17,
+      "fen": "r2qk2r/pp1n1ppp/2pbpn2/3p4/2PP4/2NQPN2/PP3PPP/R1BR2K1 b kq - 4 9",
+      "move": "Rd1",
+      "arrow": [
+        "f1",
+        "d1"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "A Quick Peaceful Conclusion",
+      "body": "The game concludes right after White's 9.Rd1 with an agreed draw. The evaluation sits at +0.20, confirming that the game remained balanced with no practical chances missed. Both players split the point after just nine moves.",
+      "ply": 17,
+      "fen": "r2qk2r/pp1n1ppp/2pbpn2/3p4/2PP4/2NQPN2/PP3PPP/R1BR2K1 b kq - 4 9",
+      "move": "Rd1",
+      "arrow": [
+        "f1",
+        "d1"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/bEAlODdr"
+}

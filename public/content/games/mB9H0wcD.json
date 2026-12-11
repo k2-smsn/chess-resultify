@@ -1,0 +1,76 @@
+{
+  "id": "mB9H0wcD",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Krawczyk, Flawian",
+    "rating": 2298,
+    "title": "CM"
+  },
+  "black": {
+    "name": "Bouska, Jiri",
+    "rating": 2380,
+    "title": "FM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "blue",
+  "readMinutes": 1,
+  "verdict": "White's miscalculation on move twenty-two conceded decisive material, making this a solid masterclass in punishing an unsound attack.",
+  "keywords": [
+    {
+      "text": "White's miscalculation",
+      "tier": "blue"
+    },
+    {
+      "text": "decisive material",
+      "tier": "blue"
+    },
+    {
+      "text": "punishing an unsound attack",
+      "tier": "blue"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Black Leaves Opening Theory",
+      "body": "Black steps away from established theory with 10...Qe7, shifting the evaluation from -0.16 to +0.00. The queen move develops a piece and connects the rooks while maintaining full equality. Both sides enter the middlegame on level terms.",
+      "ply": 20,
+      "fen": "r1b1k2r/ppp1qpp1/3p1n1p/4p3/4P3/1PNPPN2/1PP1Q1PP/R3K2R w KQkq - 1 11",
+      "move": "Qe7",
+      "arrow": [
+        "d8",
+        "e7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White's Decisive Turning Point",
+      "body": "White plays 22.Rc1, allowing the evaluation to plunge from -0.55 to -2.07 in Black's favor. This turning point surrenders the e3-pawn and leaves White under severe pressure. The engine prefers 22.Nd4, which would have kept White within half a pawn of equality.",
+      "ply": 43,
+      "fen": "r4rk1/5pp1/p4n1p/3ppQ2/1p6/1P1PP2P/1Pq1NRP1/2R3K1 b - - 1 22",
+      "move": "Rc1",
+      "arrow": [
+        "a1",
+        "c1"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Black Clinches the Win",
+      "body": "Black calmly plays 32...Kh7, sidestepping White's remaining threats. The position remains decisive at -7.61, leaving Black with a crushing advantage. White's attack is completely neutralized, sealing the outcome.",
+      "ply": 64,
+      "fen": "5r2/5pnk/p3r3/3pp1QP/1p6/1P1P1R2/1P4PK/4q3 w - - 3 33",
+      "move": "Kh7",
+      "arrow": [
+        "g8",
+        "h7"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/mB9H0wcD"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "GSwR24u2",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Sotek, Simon",
+    "rating": 2194,
+    "title": "CM"
+  },
+  "black": {
+    "name": "Vaclavik, Martin",
+    "rating": 2087
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "green",
+  "readMinutes": 1,
+  "verdict": "White seized control after Black surrendered the bishop pair, making this an instructive display of queenside pressure and conversion.",
+  "keywords": [
+    {
+      "text": "bishop pair",
+      "tier": "green"
+    },
+    {
+      "text": "queenside pressure",
+      "tier": "green"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Leaving Book with 11...Ra7",
+      "body": "Black steps out of book with 11...Ra7, moving the attacked rook along the rank to safety. The evaluation holds steady, moving slightly from +0.46 to +0.40. White retains a tiny edge, but the position remains balanced.",
+      "ply": 22,
+      "fen": "1nbq1rk1/r3bppp/pp1p4/3Qp3/P3P3/6P1/1PP1NPBP/R1B1K2R w KQ - 1 12",
+      "move": "Ra7",
+      "arrow": [
+        "a8",
+        "a7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Turning Point on d5",
+      "body": "With 20...Bxd5, Black eliminates the knight but gives up the bishop pair and hands White a decisive grip. The evaluation jumps from +1.28 to +2.00, turning White's pull into a winning advantage. Black needed 20...Bd8 to preserve the bishop and keep the deficit manageable.",
+      "ply": 40,
+      "fen": "1nr3k1/1r1qbppp/pp1p4/3bp3/P3P3/4B1P1/1PPQ1P1P/R2R1BK1 w - - 0 21",
+      "move": "Bxd5",
+      "arrow": [
+        "e6",
+        "d5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "An Exchange Sacrifice",
+      "body": "Facing fierce pressure on the light squares, Black offers an exchange sacrifice with 23...Qc6. The evaluation shifts marginally from +4.71 to +4.33, leaving White in complete control. Retreating with 23...Qc7 was better, though Black remained under heavy strain.",
+      "ply": 46,
+      "fen": "1nr3k1/1r2bppp/2qp4/1p1Qp3/4P3/4B1PB/1PP2P1P/R2R2K1 w - - 2 24",
+      "move": "Qc6",
+      "arrow": [
+        "d7",
+        "c6"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Collecting the b-Pawn",
+      "body": "White wraps up the game by taking the loose pawn with 31.Rxb4. The evaluation rests at +5.56, meaning White is easily winning with an extra exchange and dangerous passed pawns. Black has no counterplay left and the game concludes here.",
+      "ply": 61,
+      "fen": "5bk1/2q2ppp/3p4/3Qp3/1R2P3/6P1/1PP2P1P/6K1 b - - 0 31",
+      "move": "Rxb4",
+      "arrow": [
+        "b3",
+        "b4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/GSwR24u2"
+}

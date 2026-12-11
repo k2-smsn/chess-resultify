@@ -1,0 +1,172 @@
+{
+  "id": "WP2KMDjA",
+  "name": "sachy.cz Extraliga 2026/27",
+  "url": "https://lichess.org/broadcast/-/WP2KMDjA",
+  "games": [
+    {
+      "id": "7rF5QfPz",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Haba, Petr",
+        "rating": 2380,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Szotkowski, Jakub",
+        "rating": 2309,
+        "title": "IM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Mutual blunders in sharp complications decided this thrilling Caro-Kann battle, making it an essential and instructive game to study."
+    },
+    {
+      "id": "mB9H0wcD",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Krawczyk, Flawian",
+        "rating": 2298,
+        "title": "CM"
+      },
+      "black": {
+        "name": "Bouska, Jiri",
+        "rating": 2380,
+        "title": "FM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "blue",
+      "verdict": "White's miscalculation on move twenty-two conceded decisive material, making this a solid masterclass in punishing an unsound attack."
+    },
+    {
+      "id": "bEAlODdr",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Cvek, Robert",
+        "rating": 2387,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Malik, Jan",
+        "rating": 2237,
+        "title": "FM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "This game ended in an uneventful early draw right out of theory, making it an easy skip."
+    },
+    {
+      "id": "x64fxu00",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Caletka, Radomir",
+        "rating": 2233,
+        "title": "FM"
+      },
+      "black": {
+        "name": "Rasik, Vitezslav",
+        "rating": 2362,
+        "title": "GM"
+      },
+      "result": "1/2-1/2",
+      "timeControl": "classical",
+      "tier": "grey",
+      "verdict": "A quiet King's Indian ended in an early draw without major tactical drama, making this game an easy skip."
+    },
+    {
+      "id": "Nb5GMseb",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Velicka, Petr",
+        "rating": 2323,
+        "title": "GM"
+      },
+      "black": {
+        "name": "Adamek, Jiri",
+        "rating": 2235,
+        "title": "FM"
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Wild mutual blunders in the endgame decided this dramatic contest, making it an unmissable must read."
+    },
+    {
+      "id": "GSwR24u2",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Sotek, Simon",
+        "rating": 2194,
+        "title": "CM"
+      },
+      "black": {
+        "name": "Vaclavik, Martin",
+        "rating": 2087
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "green",
+      "verdict": "White seized control after Black surrendered the bishop pair, making this an instructive display of queenside pressure and conversion."
+    },
+    {
+      "id": "Qc5sIDOm",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-11",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Zidek, Damian",
+        "rating": 2100
+      },
+      "black": {
+        "name": "Svoboda, Tobias",
+        "rating": 1998
+      },
+      "result": "1-0",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "A sudden tactical blunder turned Black's winning game into a decisive White victory, making this an instructive must read."
+    },
+    {
+      "id": "plGtC17w",
+      "eventId": "WP2KMDjA",
+      "eventName": "sachy.cz Extraliga 2026/27",
+      "date": "2026-12-10",
+      "stage": "Round 9 (1 match held early)",
+      "white": {
+        "name": "Jares, Michal",
+        "rating": 2245,
+        "title": "FM"
+      },
+      "black": {
+        "name": "Nasuta, Grzegorz",
+        "rating": 2490,
+        "title": "GM"
+      },
+      "result": "0-1",
+      "timeControl": "classical",
+      "tier": "gold",
+      "verdict": "Nasuta exploited White's tactical missteps to convert a dynamic queen endgame in a gripping clash that is a must read."
+    }
+  ]
+}

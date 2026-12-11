@@ -1,0 +1,60 @@
+{
+  "id": "gR8baf2F",
+  "eventId": "UBCejtKQ",
+  "eventName": "Campionato Italiano 2026 (Italian Championship) | Assoluto",
+  "date": "2026-12-11",
+  "round": "Finale Round 2",
+  "stage": "Final, G2",
+  "white": {
+    "name": "Di Benedetto, Edoardo",
+    "rating": 2482,
+    "title": "IM"
+  },
+  "black": {
+    "name": "Barp, Alberto",
+    "rating": 2459,
+    "title": "IM"
+  },
+  "result": "1/2-1/2",
+  "timeControl": "classical",
+  "tier": "grey",
+  "readMinutes": 1,
+  "verdict": "A lifeless Grünfeld endgame liquidated directly into an uneventful draw, making this game safe to skip.",
+  "keywords": [
+    {
+      "text": "uneventful draw",
+      "tier": "grey"
+    },
+    {
+      "text": "safe to skip",
+      "tier": "grey"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White steps out of theory",
+      "body": "White activates the king toward the center with 21.Ke2, marking the first move out of opening theory. The evaluation stays dead level at +0.00 as all minor pieces have been traded. Neither side possesses any weaknesses to exploit in this symmetrical rook ending.",
+      "ply": 41,
+      "fen": "rr3k2/p4p1p/2p1p1p1/3p4/3P4/2P1P1P1/P3KP1P/RR6 b - - 3 21",
+      "move": "Ke2",
+      "arrow": [
+        "f1",
+        "e2"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Peaceful finish in pawn endgame",
+      "body": "White plays 31.h4 to secure the kingside pawns, maintaining a completely drawn +0.00 evaluation. With all rooks exchanged and the pawn structures locked, neither king can make progress. The players agreed to a split point here.",
+      "ply": 61,
+      "fen": "8/5p2/2pkp1p1/p2p3p/P2P3P/2PKP1P1/5P2/8 b - - 0 31",
+      "move": "h4",
+      "arrow": [
+        "h2",
+        "h4"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/campionato-italiano-2026-italian-championship-assoluto/finale-round-2/W19I9dSQ/gR8baf2F"
+}

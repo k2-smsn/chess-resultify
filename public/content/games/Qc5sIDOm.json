@@ -1,0 +1,118 @@
+{
+  "id": "Qc5sIDOm",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Zidek, Damian",
+    "rating": 2100
+  },
+  "black": {
+    "name": "Svoboda, Tobias",
+    "rating": 1998
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "A sudden tactical blunder turned Black's winning game into a decisive White victory, making this an instructive must read.",
+  "keywords": [
+    {
+      "text": "tactical blunder",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White leaves theory with 12.e4",
+      "body": "White steps away from established theory with 12.e4 to expand in the center. The evaluation moves from -0.68 to -1.06, slightly growing Black's lead. Black maintains comfortable development and control over the position.",
+      "ply": 23,
+      "fen": "r2q1rk1/pp1nppbp/2p1b1p1/8/2pPP3/2N3PP/PP3PB1/R1BQ1RK1 b - - 0 12",
+      "move": "e4",
+      "arrow": [
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black concedes ground on c3",
+      "body": "Black chooses 21...Nxc3, which serves as a turning point in the game. The evaluation climbs from -1.95 to -1.00, reducing Black's advantage by nearly a pawn. Trading rooks first with 21...Rxa1 would have preserved Black's commanding edge.",
+      "ply": 42,
+      "fen": "r1qr2k1/4p1bp/2p1b1p1/1p6/2pP4/2n1B1PP/1PQ2PBK/R4R2 w - - 0 22",
+      "move": "Nxc3",
+      "arrow": [
+        "d5",
+        "c3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White slips with 27.Qg4",
+      "body": "White offers 27.Qg4, another turning point that allows Black to seize firm control. The evaluation drops from -1.60 to -2.31 as Black gains significant active play. Retiring the queen with 27.Qc2 was needed to keep White within striking distance.",
+      "ply": 53,
+      "fen": "q5k1/6bp/2p3p1/1p2r3/2p3Q1/2P1B1PP/5P1K/5R2 b - - 1 27",
+      "move": "Qg4",
+      "arrow": [
+        "e4",
+        "g4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Blunder turns the tables",
+      "body": "Black blunders heavily with 31...Re5, reversing the course of the entire game. The evaluation collapses from -3.03 for Black to +2.68 for White, throwing away a winning position. Finding 31...Qf8 would have maintained a decisive edge for Black.",
+      "ply": 62,
+      "fen": "4q1k1/1R4bp/2p3p1/1p2r1Q1/2p5/4B1PP/5P1K/8 w - - 4 32",
+      "move": "Re5",
+      "arrow": [
+        "e4",
+        "e5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Only move keeps White winning",
+      "body": "White plays 33.Bd4, pinning the black rook to the king. This is the only move to maintain the winning edge, shifting the evaluation slightly to +2.78. White is now firmly in control of the position.",
+      "ply": 65,
+      "fen": "4q3/6kp/2p3p1/1p2r1Q1/2pB4/6PP/5P1K/8 b - - 1 33",
+      "move": "Bd4",
+      "arrow": [
+        "e3",
+        "d4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black sacrifices the rook",
+      "body": "Faced with overwhelming pressure, Black chooses the sacrifice 33...Kf7 to break the pin. White captures the rook and remains clearly winning at +2.86. Black's defensive chances are dwindling rapidly.",
+      "ply": 66,
+      "fen": "4q3/5k1p/2p3p1/1p2r1Q1/2pB4/6PP/5P1K/8 w - - 2 34",
+      "move": "Kf7",
+      "arrow": [
+        "g7",
+        "f7"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "White secures the win",
+      "body": "White plays 56.Bc1 to blockade Black's advanced pawns. With the evaluation exceeding +35, White is completely winning and Black has run out of resources. The game concludes with White's pawn promotion unstoppable.",
+      "ply": 111,
+      "fen": "8/1k6/2p2P1K/8/8/1p6/2p5/2B5 b - - 1 56",
+      "move": "Bc1",
+      "arrow": [
+        "g5",
+        "c1"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/Qc5sIDOm"
+}

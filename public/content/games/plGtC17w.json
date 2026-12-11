@@ -1,0 +1,96 @@
+{
+  "id": "plGtC17w",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-10",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Jares, Michal",
+    "rating": 2245,
+    "title": "FM"
+  },
+  "black": {
+    "name": "Nasuta, Grzegorz",
+    "rating": 2490,
+    "title": "GM"
+  },
+  "result": "0-1",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "Nasuta exploited White's tactical missteps to convert a dynamic queen endgame in a gripping clash that is a must read.",
+  "keywords": [
+    {
+      "text": "tactical missteps",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "White leaves book with 17.Bxd4",
+      "body": "White captures the knight on d4 to step off the known theoretical path. The evaluation shifts only slightly from -0.36 to -0.44, maintaining an essentially balanced position with a slight pull for Black. Both sides keep solid piece coordination as play transitions into an equal middle game.",
+      "ply": 33,
+      "fen": "2r2rk1/p3qppp/4b3/1pp1p3/3B4/3P2P1/PP2PPBP/2RQ1RK1 b - - 0 17",
+      "move": "Bxd4",
+      "arrow": [
+        "e3",
+        "d4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A turning point with 22.f4",
+      "body": "White pushes the f-pawn forward, looking for active counterplay on the kingside. This turning point causes the evaluation to drop from -0.65 to -1.82, handing Black a decisive advantage as the queenside pawns become vulnerable. The engine preferred 22.Qd1, which would have kept White within reach of holding the balance.",
+      "ply": 43,
+      "fen": "6k1/p4ppp/4b3/2q1p3/1p1p1P2/3P2P1/PP1QP1BP/6K1 b - - 0 22",
+      "move": "f4",
+      "arrow": [
+        "f2",
+        "f4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White sacrifices with 30.Bxg6+",
+      "body": "White sacrifices a bishop on g6 with check to strip Black's king of pawn cover. The position remains clearly winning for Black, moving from -4.09 to -3.91. Although the check creates practical complications, Black retains a decisive material and positional lead.",
+      "ply": 59,
+      "fen": "8/5p1k/4b1B1/p2qP3/1p1pQ2P/3P2P1/1P2PK2/8 b - - 0 30",
+      "move": "Bxg6+",
+      "arrow": [
+        "h5",
+        "g6"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black stumbles with 31...Qd8",
+      "body": "Black retreats the queen to d8 rather than trading queens on f3. This blunder allows White back into the game, reducing Black's advantage from -5.17 to -2.53. Black should have played 31...Qxf3+, which would have kept a crushing advantage heading into a winning endgame.",
+      "ply": 62,
+      "fen": "3q4/7k/4b1p1/p3P3/1p1p3P/3P1QP1/1P2PK2/8 w - - 2 32",
+      "move": "Qd8",
+      "arrow": [
+        "d5",
+        "d8"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Nasuta seals victory with 49...Qf1+",
+      "body": "Black delivers a final queen check on f1 to wrap up the game. The evaluation sits at -7.73, leaving Black completely winning as White's king has no respite against the advanced passed pawn. White resigned here, unable to prevent decisive material losses or checkmate.",
+      "ply": 98,
+      "fen": "8/7k/6b1/4P1P1/3p4/Q2P4/p3P3/5q1K w - - 3 50",
+      "move": "Qf1+",
+      "arrow": [
+        "f2",
+        "f1"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/plGtC17w"
+}

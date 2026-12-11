@@ -1,0 +1,96 @@
+{
+  "id": "7rF5QfPz",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Haba, Petr",
+    "rating": 2380,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Szotkowski, Jakub",
+    "rating": 2309,
+    "title": "IM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 1,
+  "verdict": "Mutual blunders in sharp complications decided this thrilling Caro-Kann battle, making it an essential and instructive game to study.",
+  "keywords": [
+    {
+      "text": "Mutual blunders",
+      "tier": "gold"
+    },
+    {
+      "text": "instructive game",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "Stepping Away from Established Theory",
+      "body": "White leaves known theory with 11.Ba5, probing Black's queenside setup. The evaluation shifts only slightly from +1.03 to +0.96, leaving White with a solid advantage of about a pawn. Black's king remains under pressure on the queenside.",
+      "ply": 21,
+      "fen": "1k1r1b1r/ppqnnpp1/2p1p2p/B2pPb2/P2P4/1N3N2/1PP1BPPP/R2Q1RK1 b - - 2 11",
+      "move": "Ba5",
+      "arrow": [
+        "d2",
+        "a5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "A Turning Point for White",
+      "body": "Black opts for 14...Bg4 instead of exchanging on d3. This was a turning point that worsened Black's position, as the evaluation rose from +1.64 to +2.35 in White's favor. The preferred 14...Bxd3 would have limited White's growing initiative.",
+      "ply": 28,
+      "fen": "1knr1b1r/ppq2p2/1np1p2p/B1NpP1p1/PP1P2b1/3B1N2/2P2PPP/R2Q1RK1 w - - 2 15",
+      "move": "Bg4",
+      "arrow": [
+        "f5",
+        "g4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "White Blunders Away the Margin",
+      "body": "White plays 30.Qe4, which blunders away most of the advantage. The evaluation dropped sharply from a winning +5.00 down to +1.58. The engine move 30.Rhb1 would have kept White completely dominant on the queenside.",
+      "ply": 59,
+      "fen": "1k1r3r/pp2npq1/4p3/P1N1P3/2pPQBpp/8/2P2PK1/R6R b - - 1 30",
+      "move": "Qe4",
+      "arrow": [
+        "e2",
+        "e4"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "Black Returns the Decisive Mistake",
+      "body": "Black fails to seize the lifeline, blundering with 30...Nc6. The evaluation immediately leapt from +1.58 to +6.66, giving White a crushing position. Defending with 30...Nd5 would have preserved Black's fighting chances.",
+      "ply": 60,
+      "fen": "1k1r3r/pp3pq1/2n1p3/P1N1P3/2pPQBpp/8/2P2PK1/R6R w - - 2 31",
+      "move": "Nc6",
+      "arrow": [
+        "e7",
+        "c6"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "Sealing the Queenside Assault",
+      "body": "White brings the second rook into the attack with 31.Rab1. The evaluation stands at +6.75, confirming that White is completely winning. Black has no viable defense against the overwhelming threats facing the king.",
+      "ply": 61,
+      "fen": "1k1r3r/pp3pq1/2n1p3/P1N1P3/2pPQBpp/8/2P2PK1/1R5R b - - 3 31",
+      "move": "Rab1",
+      "arrow": [
+        "a1",
+        "b1"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/7rF5QfPz"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "Nb5GMseb",
+  "eventId": "WP2KMDjA",
+  "eventName": "sachy.cz Extraliga 2026/27",
+  "date": "2026-12-11",
+  "round": "Round 9 (1 match held early)",
+  "stage": "Round 9 (1 match held early)",
+  "white": {
+    "name": "Velicka, Petr",
+    "rating": 2323,
+    "title": "GM"
+  },
+  "black": {
+    "name": "Adamek, Jiri",
+    "rating": 2235,
+    "title": "FM"
+  },
+  "result": "1-0",
+  "timeControl": "classical",
+  "tier": "gold",
+  "readMinutes": 2,
+  "verdict": "Wild mutual blunders in the endgame decided this dramatic contest, making it an unmissable must read.",
+  "keywords": [
+    {
+      "text": "Wild mutual blunders",
+      "tier": "gold"
+    },
+    {
+      "text": "must read",
+      "tier": "gold"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "opening",
+      "title": "17.axb5 Leaves Theory",
+      "body": "White captures on b5, taking the game out of book. The evaluation climbs slightly from +1.01 to +1.15, keeping White a pawn ahead in positional value. Black must now react to the opened queenside lines.",
+      "ply": 33,
+      "fen": "r2qrbk1/1b3p1p/1n1p1np1/pP1Pp3/1Pp1P3/2P2NN1/2B2PPP/R1BQR1K1 b - - 0 17",
+      "move": "axb5",
+      "arrow": [
+        "a4",
+        "b5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "28...Ke8 Yields Ground",
+      "body": "Black shifts the king toward the center with 28...Ke8. This turning point increases White's advantage from +1.06 to +1.73. Choosing 28...Kg7 would have kept Black's deficit much smaller.",
+      "ply": 56,
+      "fen": "4k3/4bp1p/bn1p1np1/1q1Pp1B1/1Pp1P3/2Q1N3/3N1PPP/3B2K1 w - - 8 29",
+      "move": "Ke8",
+      "arrow": [
+        "f8",
+        "e8"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "32...Ke7 Blunders Into Trouble",
+      "body": "Black steps forward with 32...Ke7, which proves to be a serious blunder. The evaluation jumps from +1.11 to +3.23, leaving White with a winning advantage. Black needed 32...Kd7 to stay competitive.",
+      "ply": 64,
+      "fen": "8/4kp1p/b2p2p1/1q1Pp1b1/1PN1P3/2Q1N3/5PPP/6K1 w - - 1 33",
+      "move": "Ke7",
+      "arrow": [
+        "e8",
+        "e7"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "33.h3 Lets Black Back In",
+      "body": "White responds with 33.h3, giving away the winning edge in a blunder. The evaluation falls from +3.23 back to +1.11, offering Black fresh hope. Finding 33.Nxe5 would have maintained White's commanding lead.",
+      "ply": 65,
+      "fen": "8/4kp1p/b2p2p1/1q1Pp1b1/1PN1P3/2Q1N2P/5PP1/6K1 b - - 0 33",
+      "move": "h3",
+      "arrow": [
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "33...h5 Hands Over The Game",
+      "body": "Black immediately blunders back with 33...h5. The evaluation leaps from +1.11 to +4.00, placing White firmly in control. Playing 33...Kd7 would have kept Black in the fight.",
+      "ply": 66,
+      "fen": "8/4kp2/b2p2p1/1q1Pp1bp/1PN1P3/2Q1N2P/5PP1/6K1 w - - 0 34",
+      "move": "h5",
+      "arrow": [
+        "h7",
+        "h5"
+      ]
+    },
+    {
+      "kind": "moment",
+      "title": "37.Nf3 Holds The Lead",
+      "body": "White retreats the knight with 37.Nf3 to address Black's threats. This was the only move to preserve the win, keeping the evaluation steady around +4.37. White remains clearly winning while Black runs out of resources.",
+      "ply": 73,
+      "fen": "8/5pk1/b2Q2p1/3P2bp/1P2P3/4NN1P/4qPP1/6K1 b - - 2 37",
+      "move": "Nf3",
+      "arrow": [
+        "e5",
+        "f3"
+      ]
+    },
+    {
+      "kind": "finish",
+      "title": "41.d6 Seals The Victory",
+      "body": "White advances the passed pawn with 41.d6, pushing the evaluation to +5.94. The pawn push leaves Black defenseless against White's overwhelming threats. White is completely winning and closes out the game.",
+      "ply": 81,
+      "fen": "6k1/5p2/3P2p1/4Q2p/1P2P3/3bqN1P/6PK/8 b - - 0 41",
+      "move": "d6",
+      "arrow": [
+        "d5",
+        "d6"
+      ]
+    }
+  ],
+  "lichessUrl": "https://lichess.org/broadcast/sachycz-extraliga-202627/round-9-1-match-held-early/ApfMwHtb/Nb5GMseb"
+}
